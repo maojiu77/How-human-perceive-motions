@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Motion Perception Experiment</title>
+  <script src="https://unpkg.com/jspsych@7.3.0"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-html-button-response"></script>
+  <script src="https://unpkg.com/@jspsych/plugin-html-keyboard-response"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <link href="https://unpkg.com/jspsych@7.3.0/css/jspsych.css" rel="stylesheet" />
+</head>
+
+<body>
+  <div id="jspsych-target"></div>
+</body>
+
+<script>
+  const jsPsych = initJsPsych({
+    display_element: 'jspsych-target'
+  });
+
+  fetch('video_list.json')
+    .then(response => response.json())
+    .then(videos => {
+      const timeline = [];
+      const subclassMap = { Animal: new Set(), Human: new Set(), "3D": new Set() };
+
+      videos.forEach(video => {
+        const [main, sub] = video.true_label.split("-");
+        if (subclassMap[main]) subclassMap[main].add(sub);
+      });
+
+      for (const key in subclassMap) {
+        subclassMap[key] = Array.from(subclassMap[key]).filter(c => c !== "Other" && c !== "not sure");
+      }
+
+      function sampleSafe(arr, n) {
+        return arr.length >= n ? jsPsych.randomization.sampleWithoutReplacement(arr, n) : arr;
+      }
+
+      const humanVideos = videos.filter(v => v.true_label.startsWith('Human'));
+      const animalVideos = videos.filter(v => v.true_label.startsWith('Animal'));
+      const d3Videos = videos.filter(v => v.true_label.startsWith('3D'));
+
+      const selectedVideos = jsPsych.randomization.shuffle([
+        ...sampleSafe(humanVideos, 10),
+        ...sampleSafe(animalVideos, 10),
+        ...sampleSafe(d3Videos, 10)
+      ]);
+
+      timeline.push({
+        type: jsPsychHtmlButtonResponse,
+        stimulus: "<h2>Welcome to the experiment</h2><p>Please judge the main category of each video (Human / Animal / 3D Motion), and choose a specific subclass if required.</p><p>Click the button below to start.</p>",
+        choices: ['Start'],
+        on_finish: data => delete data.stimulus
+      });
+
+      let trialIndex = 0;
+
+      selectedVideos.forEach(video => {
+        const [mainClass] = video.true_label.split("-");
+        trialIndex++;
+
+        const primary_class_trial = {
+          type: jsPsychHtmlButtonResponse,
+          stimulus: `
+          <video src="${video.file}" autoplay loop muted style="max-width: 100%; height: auto; margin-bottom: 10px;"></video>
+          <p>Which category do you think this video belongs to?</p>
+        `,
+          choices: ['Human', 'Animal', '3D'],
+          data: {
+            stage: 'primary_class',
+            trial_number: trialIndex,
+            video_id: video.video_id,
+            video: video.file,
+            true_label: video.true_label,
+            true_main: video.true_main || mainClass,
+            true_sub: video.sub_class || video.true_label.split("-")[1],
+            mid_class: video.mid_class || null,
+            rt_start: performance.now()
+          },
+          on_finish: function (data) {
+            delete data.stimulus;
+            data.primary_response = ['Human', 'Animal', '3D'][data.response];
+            data.primary_correct = (data.primary_response === data.true_main);
+          }
+        };
+
+        const subclass_trial_button = {
+          type: jsPsychHtmlButtonResponse,
+          stimulus: function () {
+            const last = jsPsych.data.get().filter({ stage: 'primary_class' }).last(1).values()[0];
+            return `<p>Please identify the specific <strong>${last.primary_response}</strong> subclass shown in this video:</p>`;
+          },
+          choices: function () {
+            const last = jsPsych.data.get().filter({ stage: 'primary_class' }).last(1).values()[0];
+            const pool = subclassMap[last.primary_response].filter(c => c !== last.true_sub);
+            const sampled = jsPsych.randomization.sampleWithoutReplacement(pool, 3);
+            const choices = jsPsych.randomization.shuffle([...sampled, last.true_sub]);
+            choices.push("not sure");
+            return choices;
+          },
+          data: {
+            stage: 'subclass',
+            rt_start: performance.now()
+          },
+          on_finish: function (data) {
+            const last = jsPsych.data.get().filter({ stage: 'primary_class' }).last(1).values()[0];
+            data.trial_number = last.trial_number;
+            data.video_id = last.video_id;
+            data.video = last.video;
+            data.true_label = last.true_label;
+            data.true_main = last.true_main;
+            data.true_sub = last.true_sub;
+            data.primary_response = last.primary_response;
+            data.primary_correct = last.primary_correct;
+
+            data.subclass_response = jsPsych.getCurrentTrial().choices[data.response];
+            data.subclass_correct = (data.subclass_response === last.true_sub);
+            data.subclass_rt = Math.round(performance.now() - data.rt_start);
+          }
+        };
+
+        const subclass_trial_3d = {
+          type: jsPsychHtmlButtonResponse,
+          stimulus: function () {
+            return `
+            <p>Please select the <strong>3D mid-class</strong> that best describes the motion in this video:</p>
+            <label><input type="radio" name="mid_class" value="Rotate"> Rotate</label>
+            <label><input type="radio" name="mid_class" value="Scaling"> Scaling</label>
+            <label><input type="radio" name="mid_class" value="Translate"> Translate</label>
+            <label><input type="radio" name="mid_class" value="Orientation"> Orientation</label>
+            <label><input type="radio" name="mid_class" value="Path"> Path</label>
+            <label><input type="radio" name="mid_class" value="Other"> Other</label>
+            <label><input type="radio" name="mid_class" value="not sure"> not sure</label>
+
+            <p style="margin-top:20px;"><strong>What do you think is the subclass under the selected mid-class?</strong></p>
+<div id="subclass-options"><p style='color:gray;'>Please select a mid-class to display available subclass options.</p></div>
+          `;
+          },
+          choices: ['submit'],
+          data: {
+            stage: 'subclass',
+            rt_start: performance.now()
+          },
+          on_load: function () {
+            const subChoices = {
+              Rotate: ["Around", "DownUp", "LeftRight", "RightLeft", "UpDown"],
+              Scaling: ["ZoomIn", "ZoomOut"],
+              Translate: ["BehindFront", "BottomTop", "FrontBehind", "LeftRight", "RightLeft", "TopBottom"],
+              Orientation: ["Orientation"],
+              Path: ["Path"],
+              Other: ["Other"],
+              "not sure": ["not sure"]
+            };
+            const subclassDiv = document.getElementById("subclass-options");
+            document.querySelectorAll('input[name="mid_class"]').forEach(input => {
+              input.addEventListener('change', e => {
+                subclassDiv.innerHTML = subChoices[e.target.value].map(sc =>
+                  `<label><input type="radio" name="sub_class" value="${sc}" required> ${sc}</label><br>`
+                ).join('');
+              });
+            });
+          },
+          on_finish: function (data) {
+            const last = jsPsych.data.get().filter({ stage: 'primary_class' }).last(1).values()[0];
+            data.trial_number = last.trial_number;
+            data.video_id = last.video_id;
+            data.video = last.video;
+            data.true_label = last.true_label;
+            data.true_main = last.true_main;
+            data.true_sub = last.true_sub;
+            data.primary_response = last.primary_response;
+            data.primary_correct = last.primary_correct;
+
+            data.pred_mid_class = document.querySelector('input[name="mid_class"]:checked')?.value || "no response";
+            data.pred_sub_class = document.querySelector('input[name="sub_class"]:checked')?.value || "no response";
+
+            const [_, true_mid, true_sub] = last.true_label.split("-");
+            data.mid_class_correct = (data.pred_mid_class === true_mid);
+            data.sub_class_correct = (data.pred_sub_class === true_sub);
+            data.mid_rt = Math.round(performance.now() - data.rt_start);
+            data.sub_rt = data.mid_rt;
+          }
+        };
+
+        const combined_survey_trial = {
+          type: jsPsychHtmlButtonResponse,
+          stimulus: `
+          <p><strong>How difficult was this video to recognize?</strong></p>
+          <label><input type="radio" name="difficulty" value="easy" required> easy</label>
+          <label><input type="radio" name="difficulty" value="normal"> normal</label>
+          <label><input type="radio" name="difficulty" value="hard"> hard</label>
+
+          <p style="margin-top:20px;"><strong>What did you base your judgment on?</strong></p>
+          <label><input type="radio" name="basis" value="Static contour" required> Static contour</label>
+          <label><input type="radio" name="basis" value="Dynamic changes over time"> Dynamic changes over time</label>
+
+          <p style="margin-top:20px;"><strong>How confident are you?</strong></p>
+          <label><input type="radio" name="confidence" value="1" required> Not confident at all</label>  <label><input type="radio" name="confidence" value="2"> Not very confident</label>
+          <label><input type="radio" name="confidence" value="3"> Neutral</label>
+          <label><input type="radio" name="confidence" value="4"> Confident</label>
+          <label><input type="radio" name="confidence" value="5"> Very confident</label>
+        `,
+          choices: ['submit'],
+          data: { stage: 'combined_survey' },
+          on_finish: function (data) {
+            const last = jsPsych.data.get().filter({ stage: 'primary_class' }).last(1).values()[0];
+            data.trial_number = last.trial_number;
+            data.video_id = last.video_id;
+            data.video = last.video;
+            data.true_label = last.true_label;
+            data.true_main = last.true_main;
+            data.true_sub = last.true_sub;
+            data.primary_response = last.primary_response;
+            data.primary_correct = last.primary_correct;
+
+            data.rt_ms = Math.round(performance.now() - (last?.rt_start || performance.now()));
+            data.difficulty_level = document.querySelector('input[name="difficulty"]:checked')?.value || null;
+            data.judgement_basis = document.querySelector('input[name="basis"]:checked')?.value || null;
+            data.confidence_rating = document.querySelector('input[name="confidence"]:checked')?.value || null;
+          }
+        };
+
+        timeline.push({
+          timeline: [
+            primary_class_trial,
+            { timeline: [subclass_trial_button], conditional_function: () => jsPsych.data.get().last(1).values()[0].primary_response !== "3D" },
+            { timeline: [subclass_trial_3d], conditional_function: () => jsPsych.data.get().last(1).values()[0].primary_response === "3D" },
+            combined_survey_trial
+          ],
+          on_timeline_finish: () => { jsPsych.getDisplayElement().innerHTML = ''; }
+        });
+      });
+
+      timeline.push({
+        type: jsPsychHtmlKeyboardResponse,
+        stimulus: "<h3>The experiment is over. Thank you all for your participation!</h3><p>Press any key to download the data</p>",
+        on_finish: function () {
+          const trials = jsPsych.data.get().filter({ stage: 'combined_survey' }).values();
+          const output = [];
+
+          for (let trial of trials) {
+            const trial_number = trial.trial_number;
+
+            const primary = jsPsych.data.get().filter({ stage: 'primary_class', trial_number }).values()[0] || {};
+            const subclass = jsPsych.data.get().filter({ stage: 'subclass', trial_number }).values()[0] || {};
+
+            output.push({
+              trial_number,
+              video_id: trial.video_id || primary.video_id || subclass.video_id || '',
+              video: trial.video || primary.video || subclass.video || '',
+              true_label: trial.true_label || primary.true_label || subclass.true_label || '',
+              primary_response: trial.primary_response || '',
+              primary_correct: trial.primary_correct || '',
+              subclass_response: subclass.subclass_response || '',
+              subclass_correct: subclass.subclass_correct ?? '',
+              subclass_rt: subclass.subclass_rt ?? '',
+              pred_mid_class: subclass.pred_mid_class || '',
+              mid_class_correct: subclass.mid_class_correct ?? '',
+              pred_sub_class: subclass.pred_sub_class || '',
+              sub_class_correct: subclass.sub_class_correct ?? '',
+              mid_rt: subclass.mid_rt ?? '',
+              sub_rt: subclass.sub_rt ?? '',
+              difficulty_level: trial.difficulty_level || '',
+              judgement_basis: trial.judgement_basis || '',
+              confidence_rating: trial.confidence_rating || '',
+              rt_ms: trial.rt_ms || ''
+            });
+          }
+
+          const ordered_fields = [
+            "trial_number", "video_id", "video", "true_label",
+            "primary_response", "primary_correct",
+            "subclass_response", "subclass_correct", "subclass_rt",
+            "pred_mid_class", "mid_class_correct",
+            "pred_sub_class", "sub_class_correct", "mid_rt", "sub_rt",
+            "difficulty_level", "judgement_basis", "confidence_rating", "rt_ms"
+          ];
+
+          const csv = Papa.unparse(output, { columns: ordered_fields });
+          const blob = new Blob([csv], { type: 'text/csv' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          const now = new Date();
+          const timestamp = now.toISOString().slice(0, 16).replace(/[-T:]/g, '');
+          a.download = `motion_experiment_data_${timestamp}.csv`;
+          a.href = url;
+          a.click();
+        }
+      });
+
+      jsPsych.run(timeline);
+    });
+</script>
+
+</html>

@@ -1,0 +1,481 @@
+trial_number,video_id,video,true_label,primary_response,primary_correct,subclass_response,subclass_correct,subclass_rt,pred_mid_class,mid_class_correct,pred_sub_class,sub_class_correct,mid_rt,sub_rt,difficulty_level,judgement_basis,confidence_rating,rt_ms,participant_id
+1,215,3d/Scaling-zoomin2.mp4,3D-Scaling-ZoomIn,Animal,FALSE,ZoomIn,TRUE,100941,,,,,,,normal,Dynamic changes over time,3,117441,participant_01
+2,176,3d/Translation-Front Behind3.mp4,3D-Translate-FrontBehind,3D,TRUE,,,,Other,FALSE,no response,FALSE,256867,256867,normal,Dynamic changes over time,3,268687,participant_01
+3,43,animal/Cat1.mp4,Animal-Cat,Human,FALSE,BabyCrawling,FALSE,301777,,,,,,,normal,Dynamic changes over time,3,308653,participant_01
+4,121,human/CleanAndJerk0101.mp4,Human-CleanAndJerk,3D,FALSE,,,,Orientation,FALSE,no response,FALSE,555689,555689,normal,Dynamic changes over time,3,576700,participant_01
+5,193,3d/Rotate-Left Right3.mp4,3D-Rotate-LeftRight,3D,TRUE,,,,Path,FALSE,Path,FALSE,604556,604556,normal,Dynamic changes over time,3,615884,participant_01
+6,66,animal/Dog5.mp4,Animal-Dog,Animal,TRUE,Dog,TRUE,645496,,,,,,,easy,Dynamic changes over time,4,654117,participant_01
+7,12,animal/Bear1.mp4,Animal-Camel,Animal,TRUE,Camel,TRUE,695632,,,,,,,easy,Dynamic changes over time,3,701902,participant_01
+8,157,human/BaseballPitch1101.mp4,Human-BaseballPitch,Human,TRUE,BaseballPitch,TRUE,743231,,,,,,,normal,Dynamic changes over time,3,749304,participant_01
+9,111,human/Basketball0904.mp4,Human-Basketball,Human,TRUE,Basketball,TRUE,759099,,,,,,,normal,Dynamic changes over time,3,764901,participant_01
+10,152,human/FloorGymnastics1701.mp4,Human-FloorGymnastics,Animal,FALSE,Horse,FALSE,780155,,,,,,,normal,Dynamic changes over time,3,784988,participant_01
+11,199,3d/Translation-Bottom Top2.mp4,3D-Translate-BottomTop,3D,TRUE,,,,Scaling,FALSE,ZoomIn,FALSE,801735,801735,normal,Dynamic changes over time,3,812967,participant_01
+12,123,human/BaseballPitch2101.mp4,Human-BaseballPitch,Human,TRUE,Shotput,FALSE,830453,,,,,,,normal,Dynamic changes over time,3,836955,participant_01
+13,93,human/BasketballDunk2101.mp4,Human-BasketballDunk,Human,TRUE,BasketballDunk,TRUE,844738,,,,,,,normal,Dynamic changes over time,3,850400,participant_01
+14,83,human/JumpingJack0107.mp4,Human-JumpingJack,Human,TRUE,JumpingJack,TRUE,861769,,,,,,,normal,Dynamic changes over time,3,867605,participant_01
+15,21,animal/Cat9.mp4,Animal-Cat,Animal,TRUE,Wolf,FALSE,884186,,,,,,,normal,Dynamic changes over time,3,889136,participant_01
+16,135,human/Archery0404.mp4,Human-Archery,Human,TRUE,Archery,TRUE,947554,,,,,,,normal,Dynamic changes over time,3,955152,participant_01
+17,6,animal/Giraffe2.mp4,Animal-Giraffe,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,965642,965642,normal,Dynamic changes over time,3,973114,participant_01
+18,45,animal/Leopard3.mp4,Animal-Leopard,Animal,TRUE,Leopard,TRUE,981538,,,,,,,normal,Dynamic changes over time,3,986135,participant_01
+19,208,3d/Rotate-Up Down2.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Path,FALSE,Path,FALSE,995033,995033,normal,Dynamic changes over time,3,1001352,participant_01
+20,73,animal/Tiger3.mp4,Animal-Tiger,Animal,TRUE,Tiger,TRUE,1007768,,,,,,,normal,Dynamic changes over time,3,1013240,participant_01
+21,78,human/CleanAndJerk0403.mp4,Human-CleanAndJerk,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,1022364,1022364,normal,Dynamic changes over time,3,1027285,participant_01
+22,20,animal/Cat8.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,1039153,,,,,,,normal,Dynamic changes over time,3,1046188,participant_01
+23,200,3d/Translation-Top Bottom4.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,1054439,1054439,normal,Dynamic changes over time,3,1085393,participant_01
+24,11,animal/Seaturtle1.mp4,Animal-SeaTurtle,Animal,TRUE,Crocodile1,FALSE,1092222,,,,,,,normal,Dynamic changes over time,3,1099212,participant_01
+25,173,human/Archery0101.mp4,Human-Archery,Animal,FALSE,Rat,FALSE,1115804,,,,,,,normal,Dynamic changes over time,3,1122056,participant_01
+26,212,3d/Scaling-zoomin1.mp4,3D-Scaling-ZoomIn,Human,FALSE,FloorGymnastics,FALSE,1129874,,,,,,,normal,Dynamic changes over time,3,1133720,participant_01
+27,219,3d/Rotate-Right Left4.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Translate,FALSE,RightLeft,TRUE,1149498,1149498,normal,Dynamic changes over time,3,1154397,participant_01
+28,39,animal/Cat3.mp4,Animal-Cat,Human,FALSE,BabyCrawling,FALSE,1169345,,,,,,,normal,Dynamic changes over time,3,1175220,participant_01
+29,211,3d/Translation-Right Left3.mp4,3D-Translate-RightLeft,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,1184375,1184375,normal,Dynamic changes over time,3,1189351,participant_01
+30,202,3d/Path-based motion 3.mp4,3D-Path-Path,Human,FALSE,HorseRiding,FALSE,1201072,,,,,,,normal,Dynamic changes over time,,1204821,participant_01
+1,64,animal/Pig1.mp4,Animal-Pig,Animal,TRUE,Dog,FALSE,96869,,,,,,,easy,Static contour,4,119008,participant_02
+2,109,human/BaseballPitch0704.mp4,Human-BaseballPitch,Human,TRUE,not sure,FALSE,182556,,,,,,,hard,Dynamic changes over time,2,195990,participant_02
+3,34,animal/Dear1.mp4,Animal-Dear,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,241826,241826,hard,Dynamic changes over time,1,255113,participant_02
+4,41,animal/Ostrich1.mp4,Animal-Ostrich,Animal,TRUE,Elephant,FALSE,276112,,,,,,,easy,Dynamic changes over time,5,285575,participant_02
+5,208,3d/Rotate-Up Down2.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,350016,350016,normal,Dynamic changes over time,3,362182,participant_02
+6,133,human/Diving0401.mp4,Human-Diving,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,419145,419145,hard,Static contour,1,426508,participant_02
+7,124,human/WalkingWithDog0504.mp4,Human-WalkingWithDog,Human,TRUE,WalkingWithDog,TRUE,444563,,,,,,,easy,Static contour,4,451232,participant_02
+8,210,3d/Translation-Right Left2.mp4,3D-Translate-RightLeft,Animal,FALSE,not sure,FALSE,511264,,,,,,,hard,Static contour,1,517168,participant_02
+9,10,animal/Bird4.mp4,Animal-Bird,Animal,TRUE,SeaTurtle,FALSE,533456,,,,,,,normal,Dynamic changes over time,3,538506,participant_02
+10,46,animal/Fox1.mp4,Animal-Fox,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,556064,556064,hard,Dynamic changes over time,1,564534,participant_02
+11,108,human/CliffDiving0102.mp4,Human-CliffDiving,Human,TRUE,Diving,FALSE,577575,,,,,,,,Static contour,4,581914,participant_02
+12,82,human/JumpingJack0701.mp4,Human-JumpingJack,Human,TRUE,JumpingJack,TRUE,593712,,,,,,,normal,Static contour,3,599076,participant_02
+13,218,3d/Scaling-zoomin4.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Scaling,TRUE,ZoomIn,TRUE,633869,633869,normal,Dynamic changes over time,3,639641,participant_02
+14,201,3d/Translation-Bottom Top3.mp4,3D-Translate-BottomTop,3D,TRUE,,,,Rotate,FALSE,UpDown,FALSE,661218,661218,normal,Static contour,3,666157,participant_02
+15,114,human/Diving1101.mp4,Human-Diving,Human,TRUE,Diving,TRUE,673736,,,,,,,easy,Static contour,4,682599,participant_02
+16,104,human/JumpRope0301.mp4,Human-JumpRope,Human,TRUE,JumpRope,TRUE,698343,,,,,,,easy,Dynamic changes over time,4,708384,participant_02
+17,175,human/BabyCrawling0401.mp4,Human-BabyCrawling,3D,FALSE,,,,Scaling,FALSE,ZoomOut,FALSE,723030,723030,normal,Static contour,3,728982,participant_02
+18,28,animal/Camel2.mp4,Animal-Camel,3D,FALSE,,,,Rotate,FALSE,RightLeft,FALSE,743992,743992,normal,Static contour,3,750349,participant_02
+19,47,animal/Leopard2.mp4,Animal-Leopard,Animal,TRUE,Leopard,TRUE,764618,,,,,,,easy,Static contour,4,770265,participant_02
+20,194,3d/Rotate-Up Down4.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Translate,FALSE,TopBottom,FALSE,786458,786458,normal,Dynamic changes over time,4,791411,participant_02
+21,115,human/BabyCrawling020410.mp4,Human-BabyCrawling,Human,TRUE,BabyCrawling,TRUE,804408,,,,,,,normal,Static contour,5,811462,participant_02
+22,179,3d/Translation-Left Right4.mp4,3D-Translate-LeftRight,3D,TRUE,,,,Rotate,FALSE,LeftRight,TRUE,836549,836549,normal,Dynamic changes over time,4,842599,participant_02
+23,30,animal/Rat2.mp4,Animal-Rat,Animal,TRUE,Rat,TRUE,854512,,,,,,,normal,Static contour,4,859097,participant_02
+24,185,3d/Scaling-zoomout2.mp4,3D-Scaling-ZoomOut,3D,TRUE,,,,Scaling,TRUE,ZoomOut,TRUE,866472,866472,easy,Dynamic changes over time,5,873082,participant_02
+25,190,3d/Translation-Bottom Top4.mp4,3D-Translate-BottomTop,3D,TRUE,,,,Rotate,FALSE,DownUp,FALSE,898388,898388,normal,Dynamic changes over time,3,906735,participant_02
+26,193,3d/Rotate-Left Right3.mp4,3D-Rotate-LeftRight,3D,TRUE,,,,Rotate,TRUE,LeftRight,TRUE,920247,920247,normal,Dynamic changes over time,2,926901,participant_02
+27,58,animal/Dear4.mp4,Animal-Dear,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,939240,939240,hard,Static contour,1,944626,participant_02
+28,146,human/JumpRope1403.mp4,Human-JumpRope,Human,TRUE,JumpRope,TRUE,954790,,,,,,,normal,Static contour,4,960477,participant_02
+29,68,animal/Goat1.mp4,Animal-Goat,Animal,TRUE,Leopard,FALSE,969899,,,,,,,normal,Static contour,4,975899,participant_02
+30,186,3d/Translation-Front Behind4.mp4,3D-Translate-FrontBehind,3D,TRUE,,,,Scaling,FALSE,ZoomOut,FALSE,992223,992223,hard,Dynamic changes over time,2,998580,participant_02
+1,4,animal/Bird3.mp4,Animal-Bird,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,164366,164366,normal,Static contour,3,204435,participant_03
+2,156,human/Basketball2204.mp4,Human-Basketball,Human,TRUE,Basketball,TRUE,226584,,,,,,,easy,Dynamic changes over time,4,256644,participant_03
+3,65,animal/Goat2.mp4,Animal-Goat,Human,FALSE,BabyCrawling,FALSE,299385,,,,,,,hard,Dynamic changes over time,2,308069,participant_03
+4,144,human/BaseballPitch1401.mp4,Human-BaseballPitch,Human,TRUE,BasketballDunk,FALSE,335936,,,,,,,easy,Dynamic changes over time,4,342684,participant_03
+5,197,3d/Orientation-based motion2.mp4,3D-Orientation-Orientation,3D,TRUE,,,,Orientation,TRUE,no response,FALSE,411694,411694,normal,Dynamic changes over time,3,424153,participant_03
+6,53,animal/Cat12.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,432620,,,,,,,easy,Dynamic changes over time,5,439068,participant_03
+7,138,human/BreastStroke0104.mp4,Human-BreastStroke,3D,FALSE,,,,Rotate,FALSE,Around,FALSE,461569,461569,easy,Dynamic changes over time,4,467919,participant_03
+8,192,3d/Translation-Top Bottom2.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Rotate,FALSE,UpDown,FALSE,490146,490146,normal,Dynamic changes over time,3,502036,participant_03
+9,18,animal/Snake4.mp4,Animal-Snake,3D,FALSE,,,,Path,FALSE,Path,FALSE,526570,526570,normal,Dynamic changes over time,3,532498,participant_03
+10,209,3d/Translation-Right Left4.mp4,3D-Translate-RightLeft,3D,TRUE,,,,Rotate,FALSE,RightLeft,TRUE,554622,554622,hard,Dynamic changes over time,2,560846,participant_03
+11,186,3d/Translation-Front Behind4.mp4,3D-Translate-FrontBehind,Animal,FALSE,not sure,FALSE,576176,,,,,,,hard,Dynamic changes over time,1,582329,participant_03
+12,26,animal/buzhidao1.mp4,Animal-Other,Animal,TRUE,not sure,FALSE,627310,,,,,,,hard,Dynamic changes over time,1,632359,participant_03
+13,10,animal/Bird4.mp4,Animal-Bird,Animal,TRUE,Shark,FALSE,648570,,,,,,,easy,Dynamic changes over time,4,653969,participant_03
+14,104,human/JumpRope0301.mp4,Human-JumpRope,Human,TRUE,JumpRope,TRUE,663252,,,,,,,easy,Dynamic changes over time,5,668415,participant_03
+15,58,animal/Dear4.mp4,Animal-Dear,Animal,TRUE,SeaTurtle,FALSE,690834,,,,,,,hard,Dynamic changes over time,2,697377,participant_03
+16,95,human/BasketballDunk0104.mp4,Human-BasketballDunk,3D,FALSE,,,,Scaling,FALSE,ZoomOut,FALSE,723553,723553,hard,Dynamic changes over time,2,731312,participant_03
+17,162,human/BabyCrawling0204.mp4,Human-BabyCrawling,Human,TRUE,BabyCrawling,TRUE,744936,,,,,,,easy,Dynamic changes over time,5,749890,participant_03
+18,123,human/BaseballPitch2101.mp4,Human-BaseballPitch,Human,TRUE,BaseballPitch,TRUE,764835,,,,,,,easy,Dynamic changes over time,5,770249,participant_03
+19,174,human/BoxingPunchingBag1607.mp4,Human-BoxingPunchingBag,Human,TRUE,BoxingPunchingBag,TRUE,787223,,,,,,,easy,Dynamic changes over time,5,791458,participant_03
+20,206,3d/Translation-Behind Front3.mp4,3D-Translate-BehindFront,3D,TRUE,,,,Scaling,FALSE,ZoomOut,FALSE,813919,813919,easy,Static contour,4,819917,participant_03
+21,96,human/BabyCrawling1003.mp4,Human-BabyCrawling,Human,TRUE,not sure,FALSE,863162,,,,,,,hard,Dynamic changes over time,1,869283,participant_03
+22,208,3d/Rotate-Up Down2.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Translate,FALSE,BehindFront,FALSE,930594,930594,normal,Dynamic changes over time,3,937907,participant_03
+23,47,animal/Leopard2.mp4,Animal-Leopard,Animal,TRUE,Wolf,FALSE,950199,,,,,,,easy,Dynamic changes over time,5,955673,participant_03
+24,51,animal/Ostrich2.mp4,Animal-Ostrich,Animal,TRUE,Ostrich,TRUE,965030,,,,,,,easy,Dynamic changes over time,5,969922,participant_03
+25,194,3d/Rotate-Up Down4.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Rotate,TRUE,Around,FALSE,1005432,1005432,normal,Dynamic changes over time,3,1010855,participant_03
+26,27,animal/Snake1.mp4,Animal-Snake,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,1026690,1026690,hard,Static contour,1,1035971,participant_03
+27,200,3d/Translation-Top Bottom4.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Translate,TRUE,BottomTop,FALSE,1055889,1055889,normal,Dynamic changes over time,3,1063266,participant_03
+28,143,human/Fencing0101.mp4,Human-Fencing,Human,TRUE,Fencing,TRUE,1085732,,,,,,,easy,Dynamic changes over time,5,1089348,participant_03
+29,183,3d/Rotate-Down Up3.mp4,3D-Rotate-DownUp,3D,TRUE,,,,Rotate,TRUE,DownUp,TRUE,1106733,1106733,normal,Dynamic changes over time,3,1111271,participant_03
+30,207,3d/Translation-Behind Front2.mp4,3D-Translate-BehindFront,3D,TRUE,,,,Scaling,FALSE,ZoomIn,FALSE,1132217,1132217,easy,Dynamic changes over time,5,1137888,participant_03
+1,37,animal/Cat15.mp4,Animal-Cat,Animal,TRUE,Horse,FALSE,49341,,,,,,,normal,Dynamic changes over time,3,67901,participant_04
+2,1,animal/Turtle2.mp4,Animal-Turtle,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,155479,155479,hard,Dynamic changes over time,2,170012,participant_04
+3,72,animal/Dog1.mp4,Animal-Dog,Animal,TRUE,Dog,TRUE,189252,,,,,,,easy,Dynamic changes over time,4,202604,participant_04
+4,192,3d/Translation-Top Bottom2.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Translate,TRUE,BottomTop,FALSE,241808,241808,normal,Dynamic changes over time,3,248557,participant_04
+5,3,animal/Shark2.mp4,Animal-Shark,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,324047,324047,,Dynamic changes over time,2,340149,participant_04
+6,124,human/WalkingWithDog0504.mp4,Human-WalkingWithDog,3D,FALSE,,,,Rotate,FALSE,Around,FALSE,409444,409444,hard,Dynamic changes over time,1,423163,participant_04
+7,190,3d/Translation-Bottom Top4.mp4,3D-Translate-BottomTop,Human,FALSE,not sure,FALSE,486602,,,,,,,hard,Dynamic changes over time,2,495619,participant_04
+8,73,animal/Tiger3.mp4,Animal-Tiger,Animal,TRUE,Tiger,TRUE,504714,,,,,,,easy,Static contour,5,516355,participant_04
+9,203,3d/Orientation-based motion1.mp4,3D-Orientation-Orientation,Human,FALSE,BoxingPunchingBag,FALSE,572122,,,,,,,hard,Dynamic changes over time,3,577683,participant_04
+10,112,human/Bike02.mp4,Human-Bike,Human,TRUE,Bike,TRUE,612899,,,,,,,normal,Dynamic changes over time,4,618726,participant_04
+11,122,human/BodyWeightSquats1101.mp4,Human-BodyWeightSquats,Human,TRUE,BodyWeightSquats,TRUE,699523,,,,,,,easy,Dynamic changes over time,4,705963,participant_04
+12,7,animal/Bird1.mp4,Animal-Bird,Human,FALSE,Archery,FALSE,772825,,,,,,,normal,Static contour,3,779986,participant_04
+13,30,animal/Rat2.mp4,Animal-Rat,Animal,TRUE,Rat,TRUE,819119,,,,,,,normal,Static contour,3,826890,participant_04
+14,71,animal/Wolf1.mp4,Animal-Wolf,Human,FALSE,Shotput,FALSE,907593,,,,,,,hard,Dynamic changes over time,2,913085,participant_04
+15,146,human/JumpRope1403.mp4,Human-JumpRope,Human,TRUE,JumpRope,TRUE,929309,,,,,,,easy,Dynamic changes over time,4,934548,participant_04
+16,113,human/BrushingTeeth0504.mp4,Human-BrushingTeeth,Human,TRUE,BrushingTeeth,TRUE,981724,,,,,,,normal,Dynamic changes over time,3,986372,participant_04
+17,184,3d/Rotate-Down Up2.mp4,3D-Rotate-DownUp,3D,TRUE,,,,Scaling,FALSE,ZoomIn,FALSE,1026875,1026875,hard,Static contour,2,1033564,participant_04
+18,127,human/TennisSwing0101.mp4,Human-TennisSwing,Human,TRUE,Shotput,FALSE,1054474,,,,,,,easy,Dynamic changes over time,4,1059392,participant_04
+19,118,human/CliffDiving2303.mp4,Human-CliffDiving,Human,TRUE,CliffDiving,TRUE,1073222,,,,,,,easy,Dynamic changes over time,4,1077708,participant_04
+20,193,3d/Rotate-Left Right3.mp4,3D-Rotate-LeftRight,3D,TRUE,,,,Rotate,TRUE,Around,FALSE,1107930,1107930,normal,Dynamic changes over time,2,1112928,participant_04
+21,152,human/FloorGymnastics1701.mp4,Human-FloorGymnastics,Human,TRUE,FloorGymnastics,TRUE,1148787,,,,,,,normal,Dynamic changes over time,4,1153458,participant_04
+22,201,3d/Translation-Bottom Top3.mp4,3D-Translate-BottomTop,3D,TRUE,,,,Translate,TRUE,TopBottom,FALSE,1182479,1182479,normal,Dynamic changes over time,4,1186806,participant_04
+23,39,animal/Cat3.mp4,Animal-Cat,Human,FALSE,BlowDryHair,FALSE,1209595,,,,,,,hard,Dynamic changes over time,2,1218035,participant_04
+24,117,human/BaseballPitch0104.mp4,Human-BaseballPitch,Human,TRUE,Shotput,FALSE,1263660,,,,,,,easy,Dynamic changes over time,4,1269013,participant_04
+25,187,3d/Translation-Left Right2.mp4,3D-Translate-LeftRight,3D,TRUE,,,,Rotate,FALSE,Around,FALSE,1297264,1297264,hard,Dynamic changes over time,1,1302996,participant_04
+26,61,animal/Cat10.mp4,Animal-Cat,Animal,TRUE,Leopard,FALSE,1367490,,,,,,,hard,Static contour,2,1373142,participant_04
+27,205,3d/Rotate-Up Down3.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Rotate,TRUE,UpDown,TRUE,1391328,1391328,easy,Dynamic changes over time,5,1396329,participant_04
+28,105,human/BodyWeightSquats1701.mp4,Human-BodyWeightSquats,Human,TRUE,BodyWeightSquats,TRUE,1405444,,,,,,,easy,Dynamic changes over time,5,1410597,participant_04
+29,200,3d/Translation-Top Bottom4.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,1441305,1441305,easy,Dynamic changes over time,4,1454352,participant_04
+30,214,3d/Scaling-zoomin3.mp4,3D-Scaling-ZoomIn,Human,FALSE,ZoomIn,TRUE,1488845,,,,,,,hard,Dynamic changes over time,1,1495819,participant_04
+1,63,animal/Cat6.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,32207,,,,,,,normal,Dynamic changes over time,2,47256,participant_05
+2,96,human/BabyCrawling1003.mp4,Human-BabyCrawling,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,91366,91366,hard,Static contour,1,107314,participant_05
+3,208,3d/Rotate-Up Down2.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Rotate,TRUE,UpDown,TRUE,148087,148087,normal,Dynamic changes over time,3,168816,participant_05
+4,51,animal/Ostrich2.mp4,Animal-Ostrich,Animal,TRUE,Giraffe,FALSE,187076,,,,,,,easy,Static contour,4,220612,participant_05
+5,174,human/BoxingPunchingBag1607.mp4,Human-BoxingPunchingBag,Human,TRUE,BoxingSpeedBag,FALSE,235101,,,,,,,easy,Dynamic changes over time,3,242942,participant_05
+6,162,human/BabyCrawling0204.mp4,Human-BabyCrawling,Animal,FALSE,not sure,FALSE,262211,,,,,,,,,3,266865,participant_05
+7,186,3d/Translation-Front Behind4.mp4,3D-Translate-FrontBehind,3D,TRUE,,,,Other,FALSE,Other,FALSE,293968,293968,normal,Dynamic changes over time,4,301596,participant_05
+8,131,human/BandMarching0307.mp4,Human-BandMarching,3D,FALSE,,,,Translate,FALSE,LeftRight,FALSE,337240,337240,normal,Dynamic changes over time,3,348249,participant_05
+9,39,animal/Cat3.mp4,Animal-Cat,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,367235,367235,hard,Dynamic changes over time,4,376490,participant_05
+10,33,animal/Cat14.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,443141,,,,,,,normal,Dynamic changes over time,3,488969,participant_05
+11,193,3d/Rotate-Left Right3.mp4,3D-Rotate-LeftRight,3D,TRUE,,,,not sure,FALSE,not sure,FALSE,531069,531069,hard,Dynamic changes over time,3,544345,participant_05
+12,181,3d/Translation-Left Right3.mp4,3D-Translate-LeftRight,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,598713,598713,hard,Dynamic changes over time,3,616921,participant_05
+13,57,animal/Cat7.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,635276,,,,,,,easy,Dynamic changes over time,5,644224,participant_05
+14,188,3d/Scaling-zoomout1.mp4,3D-Scaling-ZoomOut,Animal,FALSE,not sure,FALSE,665809,,,,,,,hard,Dynamic changes over time,2,670866,participant_05
+15,192,3d/Translation-Top Bottom2.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Path,FALSE,Path,FALSE,686654,686654,normal,Dynamic changes over time,3,693668,participant_05
+16,70,animal/Tiger2.mp4,Animal-Tiger,Animal,TRUE,Tiger,TRUE,705610,,,,,,,easy,Dynamic changes over time,4,714371,participant_05
+17,95,human/BasketballDunk0104.mp4,Human-BasketballDunk,3D,FALSE,,,,Scaling,FALSE,ZoomIn,FALSE,731533,731533,normal,Dynamic changes over time,4,743284,participant_05
+18,163,human/Archery0704.mp4,Human-Archery,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,759182,759182,normal,Dynamic changes over time,4,767613,participant_05
+19,205,3d/Rotate-Up Down3.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Scaling,FALSE,ZoomOut,FALSE,780906,780906,normal,Dynamic changes over time,5,786839,participant_05
+20,100,human/BlowDryHair1901.mp4,Human-BlowDryHair,3D,FALSE,,,,Other,FALSE,Other,FALSE,803528,803528,hard,Dynamic changes over time,4,814434,participant_05
+21,170,human/Bowling0107.mp4,Human-Bowling,3D,FALSE,,,,Other,FALSE,Other,FALSE,838855,838855,hard,Dynamic changes over time,3,844070,participant_05
+22,182,3d/Scaling-zoomout3.mp4,3D-Scaling-ZoomOut,3D,TRUE,,,,Other,FALSE,Other,FALSE,863048,863048,normal,Dynamic changes over time,2,871656,participant_05
+23,6,animal/Giraffe2.mp4,Animal-Giraffe,Animal,TRUE,Giraffe,TRUE,882647,,,,,,,easy,Dynamic changes over time,4,888843,participant_05
+24,184,3d/Rotate-Down Up2.mp4,3D-Rotate-DownUp,3D,TRUE,,,,Scaling,FALSE,ZoomOut,FALSE,910602,910602,normal,Dynamic changes over time,3,918518,participant_05
+25,151,human/Shotput0104.mp4,Human-Shotput,Human,TRUE,Shotput,TRUE,961401,,,,,,,normal,Dynamic changes over time,5,966731,participant_05
+26,54,animal/Frog1.mp4,Animal-Frog,Animal,TRUE,Rhino,FALSE,982013,,,,,,,normal,Dynamic changes over time,3,989379,participant_05
+27,40,animal/Rhino2.mp4,Animal-Rhino,Animal,TRUE,Rhino,TRUE,995454,,,,,,,normal,Dynamic changes over time,4,1000590,participant_05
+28,115,human/BabyCrawling020410.mp4,Human-BabyCrawling,Human,TRUE,BabyCrawling,TRUE,1006199,,,,,,,easy,Dynamic changes over time,4,1014943,participant_05
+29,5,animal/Turtle3.mp4,Animal-Turtle,3D,FALSE,,,,Scaling,FALSE,ZoomOut,FALSE,1032968,1032968,normal,Dynamic changes over time,4,1038327,participant_05
+30,189,3d/Rotate-Left Right2.mp4,3D-Rotate-LeftRight,3D,TRUE,,,,Orientation,FALSE,no response,FALSE,1057491,1057491,hard,Dynamic changes over time,4,1063874,participant_05
+1,67,animal/Dog4.mp4,Animal-Dog,Animal,TRUE,Dog,TRUE,64122,,,,,,,normal,Dynamic changes over time,3,80881,participant_06
+2,118,human/CliffDiving2303.mp4,Human-CliffDiving,Human,TRUE,CliffDiving,TRUE,104996,,,,,,,easy,Dynamic changes over time,4,114813,participant_06
+3,145,human/Basketball2507.mp4,Human-Basketball,3D,FALSE,,,,Path,FALSE,Path,FALSE,147854,147854,hard,Static contour,2,160476,participant_06
+4,219,3d/Rotate-Right Left4.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,180785,180785,normal,Dynamic changes over time,3,190892,participant_06
+5,191,3d/Translation-Top Bottom3.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Rotate,FALSE,UpDown,FALSE,219849,219849,normal,Dynamic changes over time,4,228488,participant_06
+6,93,human/BasketballDunk2101.mp4,Human-BasketballDunk,Human,TRUE,BasketballDunk,TRUE,246874,,,,,,,normal,Dynamic changes over time,5,254247,participant_06
+7,117,human/BaseballPitch0104.mp4,Human-BaseballPitch,Human,TRUE,CliffDiving,FALSE,264901,,,,,,,easy,Dynamic changes over time,5,271582,participant_06
+8,195,3d/Translation-Behind Front4.mp4,3D-Translate-BehindFront,3D,TRUE,,,,Scaling,FALSE,ZoomIn,FALSE,289194,289194,easy,Dynamic changes over time,5,294394,participant_06
+9,215,3d/Scaling-zoomin2.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Scaling,TRUE,ZoomIn,TRUE,316440,316440,hard,Dynamic changes over time,2,321908,participant_06
+10,74,animal/Tiger1.mp4,Animal-Tiger,Animal,TRUE,Tiger,TRUE,330195,,,,,,,easy,Dynamic changes over time,5,336119,participant_06
+11,60,animal/Frog2.mp4,Animal-Frog,Animal,TRUE,Fox,FALSE,352094,,,,,,,easy,Dynamic changes over time,5,357342,participant_06
+12,101,human/BasketballDunk0201.mp4,Human-BasketballDunk,3D,FALSE,,,,Rotate,FALSE,LeftRight,FALSE,402680,402680,hard,Static contour,4,410186,participant_06
+13,58,animal/Dear4.mp4,Animal-Dear,Animal,TRUE,Frog,FALSE,449131,,,,,,,normal,Dynamic changes over time,4,458736,participant_06
+14,141,human/BandMarching0704.mp4,Human-BandMarching,3D,FALSE,,,,Rotate,FALSE,Around,FALSE,471464,471464,normal,Static contour,4,485537,participant_06
+15,69,animal/Duck1.mp4,Animal-Duck,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,602017,602017,hard,Dynamic changes over time,2,615858,participant_06
+16,17,animal/Monkey2.mp4,Animal-Monkey,Animal,TRUE,Monkey,TRUE,630000,,,,,,,easy,Dynamic changes over time,5,636156,participant_06
+17,194,3d/Rotate-Up Down4.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Rotate,TRUE,DownUp,FALSE,648602,648602,easy,Static contour,5,685171,participant_06
+18,104,human/JumpRope0301.mp4,Human-JumpRope,Human,TRUE,JumpingJack,FALSE,693111,,,,,,,normal,Dynamic changes over time,4,700271,participant_06
+19,36,animal/Leopard1.mp4,Animal-Leopard,Animal,TRUE,Tiger,FALSE,710709,,,,,,,easy,Dynamic changes over time,5,716517,participant_06
+20,210,3d/Translation-Right Left2.mp4,3D-Translate-RightLeft,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,732952,732952,hard,Static contour,1,743569,participant_06
+21,77,human/Archery1004.mp4,Human-Archery,Human,TRUE,BrushingTeeth,FALSE,761884,,,,,,,easy,Static contour,5,767012,participant_06
+22,3,animal/Shark2.mp4,Animal-Shark,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,794417,794417,hard,Dynamic changes over time,1,800167,participant_06
+23,162,human/BabyCrawling0204.mp4,Human-BabyCrawling,Human,TRUE,BabyCrawling,TRUE,818821,,,,,,,normal,Dynamic changes over time,3,824939,participant_06
+24,179,3d/Translation-Left Right4.mp4,3D-Translate-LeftRight,3D,TRUE,,,,Rotate,FALSE,LeftRight,TRUE,853933,853933,easy,Dynamic changes over time,4,858333,participant_06
+25,37,animal/Cat15.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,864312,,,,,,,easy,Dynamic changes over time,5,869990,participant_06
+26,99,human/BasketballDunk0407.mp4,Human-BasketballDunk,Animal,FALSE,not sure,FALSE,880251,,,,,,,hard,Dynamic changes over time,1,885570,participant_06
+27,22,animal/Snake2.mp4,Animal-Snake,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,907269,907269,hard,Dynamic changes over time,1,911940,participant_06
+28,176,3d/Translation-Front Behind3.mp4,3D-Translate-FrontBehind,3D,TRUE,,,,Rotate,FALSE,LeftRight,FALSE,927096,927096,normal,Dynamic changes over time,1,935719,participant_06
+29,198,3d/Path-based motion 2.mp4,3D-Path-Path,3D,TRUE,,,,Rotate,FALSE,LeftRight,FALSE,965666,965666,normal,Dynamic changes over time,5,971695,participant_06
+30,203,3d/Orientation-based motion1.mp4,3D-Orientation-Orientation,3D,TRUE,,,,Rotate,FALSE,Around,FALSE,993540,993540,hard,Dynamic changes over time,3,999432,participant_06
+1,42,animal/Ostrich3.mp4,Animal-Ostrich,Animal,TRUE,Ostrich,TRUE,254951,,,,,,,normal,Static contour,4,270672,participant_07
+2,163,human/Archery0704.mp4,Human-Archery,Animal,FALSE,not sure,FALSE,342893,,,,,,,hard,Static contour,1,358431,participant_07
+3,19,animal/Monkey1.mp4,Animal-Monkey,Animal,TRUE,Monkey,TRUE,368206,,,,,,,easy,Dynamic changes over time,5,387730,participant_07
+4,132,human/BreastStroke0504.mp4,Human-BreastStroke,Animal,FALSE,not sure,FALSE,413336,,,,,,,hard,Dynamic changes over time,1,425772,participant_07
+5,217,3d/Scaling-zoomin5.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Scaling,TRUE,ZoomIn,TRUE,449656,449656,normal,Dynamic changes over time,4,462103,participant_07
+6,61,animal/Cat10.mp4,Animal-Cat,Animal,TRUE,not sure,FALSE,504457,,,,,,,hard,Static contour,2,514101,participant_07
+7,16,animal/Bird6.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,519921,,,,,,,easy,Dynamic changes over time,5,526650,participant_07
+8,212,3d/Scaling-zoomin1.mp4,3D-Scaling-ZoomIn,Human,FALSE,ZoomIn,TRUE,550315,,,,,,,normal,Dynamic changes over time,3,559522,participant_07
+9,161,human/TaiChi0302.mp4,Human-TaiChi,Human,TRUE,TaiChi,TRUE,573557,,,,,,,easy,Dynamic changes over time,5,582351,participant_07
+10,53,animal/Cat12.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,592632,,,,,,,normal,Dynamic changes over time,4,600054,participant_07
+11,63,animal/Cat6.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,608117,,,,,,,easy,Dynamic changes over time,5,614654,participant_07
+12,157,human/BaseballPitch1101.mp4,Human-BaseballPitch,Animal,FALSE,Dog,FALSE,660665,,,,,,,hard,Dynamic changes over time,2,707691,participant_07
+13,173,human/Archery0101.mp4,Human-Archery,Human,TRUE,not sure,FALSE,736411,,,,,,,hard,Dynamic changes over time,4,778541,participant_07
+14,187,3d/Translation-Left Right2.mp4,3D-Translate-LeftRight,3D,TRUE,,,,Translate,TRUE,LeftRight,TRUE,848556,848556,normal,Dynamic changes over time,4,867422,participant_07
+15,179,3d/Translation-Left Right4.mp4,3D-Translate-LeftRight,3D,TRUE,,,,Rotate,FALSE,LeftRight,TRUE,892686,892686,easy,Dynamic changes over time,4,899471,participant_07
+16,40,animal/Rhino2.mp4,Animal-Rhino,Animal,TRUE,Rhino,TRUE,905595,,,,,,,easy,Static contour,5,912001,participant_07
+17,219,3d/Rotate-Right Left4.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Rotate,TRUE,LeftRight,FALSE,921673,921673,easy,Dynamic changes over time,5,928269,participant_07
+18,141,human/BandMarching0704.mp4,Human-BandMarching,Animal,FALSE,not sure,FALSE,953401,,,,,,,hard,Dynamic changes over time,1,977367,participant_07
+19,165,human/BodyWeightSquats0101.mp4,Human-BodyWeightSquats,Human,TRUE,BodyWeightSquats,TRUE,1032004,,,,,,,easy,Dynamic changes over time,5,1041057,participant_07
+20,112,human/Bike02.mp4,Human-Bike,Human,TRUE,Bike,TRUE,1053722,,,,,,,easy,Dynamic changes over time,5,1062045,participant_07
+21,156,human/Basketball2204.mp4,Human-Basketball,Human,TRUE,Basketball,TRUE,1081742,,,,,,,easy,Dynamic changes over time,4,1088046,participant_07
+22,205,3d/Rotate-Up Down3.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Rotate,TRUE,UpDown,TRUE,1096409,1096409,easy,Dynamic changes over time,5,1106731,participant_07
+23,93,human/BasketballDunk2101.mp4,Human-BasketballDunk,Human,TRUE,BasketballDunk,TRUE,1118462,,,,,,,easy,Dynamic changes over time,5,1123645,participant_07
+24,216,3d/Rotate-Right Left2.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Rotate,TRUE,RightLeft,TRUE,1140506,1140506,easy,Dynamic changes over time,5,1149136,participant_07
+25,7,animal/Bird1.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,1159668,,,,,,,normal,Dynamic changes over time,4,1167665,participant_07
+26,186,3d/Translation-Front Behind4.mp4,3D-Translate-FrontBehind,3D,TRUE,,,,Rotate,FALSE,RightLeft,FALSE,1181785,1181785,normal,Dynamic changes over time,4,1189505,participant_07
+27,197,3d/Orientation-based motion2.mp4,3D-Orientation-Orientation,3D,TRUE,,,,not sure,FALSE,not sure,FALSE,1226711,1226711,hard,Static contour,1,1240448,participant_07
+28,14,animal/Horse1.mp4,Animal-Horse,Animal,TRUE,Zebra,FALSE,1251732,,,,,,,normal,Static contour,4,1258515,participant_07
+29,54,animal/Frog1.mp4,Animal-Frog,Animal,TRUE,Frog,TRUE,1266982,,,,,,,easy,Static contour,5,1273081,participant_07
+30,200,3d/Translation-Top Bottom4.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Rotate,FALSE,DownUp,FALSE,1283019,1283019,easy,Dynamic changes over time,5,1289173,participant_07
+1,177,3d/Rotate-Down Up4.mp4,3D-Rotate-DownUp,Animal,FALSE,not sure,FALSE,48553,,,,,,,hard,Dynamic changes over time,3,65163,participant_08
+2,86,human/BalanceBeam0701.mp4,Human-BalanceBeam,3D,FALSE,,,,Path,FALSE,Path,FALSE,102866,102866,normal,Dynamic changes over time,3,110701,participant_08
+3,178,3d/Translation-Front Behind2.mp4,3D-Translate-FrontBehind,Animal,FALSE,SeaTurtle,FALSE,129056,,,,,,,normal,Dynamic changes over time,3,136291,participant_08
+4,215,3d/Scaling-zoomin2.mp4,3D-Scaling-ZoomIn,Animal,FALSE,Goat,FALSE,171830,,,,,,,normal,Dynamic changes over time,4,181479,participant_08
+5,74,animal/Tiger1.mp4,Animal-Tiger,Animal,TRUE,Tiger,TRUE,211960,,,,,,,easy,Static contour,5,221261,participant_08
+6,174,human/BoxingPunchingBag1607.mp4,Human-BoxingPunchingBag,Human,TRUE,BoxingPunchingBag,TRUE,242644,,,,,,,normal,Dynamic changes over time,4,252958,participant_08
+7,28,animal/Camel2.mp4,Animal-Camel,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,305887,305887,normal,Dynamic changes over time,2,314124,participant_08
+8,203,3d/Orientation-based motion1.mp4,3D-Orientation-Orientation,Animal,FALSE,not sure,FALSE,371693,,,,,,,hard,Dynamic changes over time,2,378795,participant_08
+9,195,3d/Translation-Behind Front4.mp4,3D-Translate-BehindFront,Animal,FALSE,Shark,FALSE,418829,,,,,,,hard,Dynamic changes over time,3,432613,participant_08
+10,160,human/Billiards2107.mp4,Human-Billiards,Animal,FALSE,Giraffe,FALSE,487448,,,,,,,hard,Dynamic changes over time,3,494573,participant_08
+11,119,human/Bike01.mp4,Human-Bike,Human,TRUE,Bike,TRUE,505698,,,,,,,easy,Dynamic changes over time,3,511759,participant_08
+12,212,3d/Scaling-zoomin1.mp4,3D-Scaling-ZoomIn,Animal,FALSE,Ostrich,FALSE,612258,,,,,,,normal,Dynamic changes over time,3,621337,participant_08
+13,88,human/BlowDryHair0104.mp4,Human-BlowDryHair,Animal,FALSE,BlowDryHair,TRUE,769821,,,,,,,normal,Dynamic changes over time,3,794146,participant_08
+14,12,animal/Bear1.mp4,Animal-Camel,Animal,TRUE,Camel,TRUE,822316,,,,,,,easy,Dynamic changes over time,3,829381,participant_08
+15,166,human/CleanAndJerk1101.mp4,Human-CleanAndJerk,Animal,FALSE,Rhino,FALSE,899740,,,,,,,hard,Static contour,3,905997,participant_08
+16,180,3d/Rotate-Aroundmp4.mp4,3D-Rotate-Around,3D,TRUE,,,,Path,FALSE,Path,FALSE,1016576,1016576,normal,Dynamic changes over time,3,1031810,participant_08
+17,3,animal/Shark2.mp4,Animal-Shark,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,1056467,1056467,hard,Dynamic changes over time,3,1064499,participant_08
+18,68,animal/Goat1.mp4,Animal-Goat,Animal,TRUE,Goat,TRUE,1075363,,,,,,,easy,Dynamic changes over time,3,1106042,participant_08
+19,100,human/BlowDryHair1901.mp4,Human-BlowDryHair,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,1210188,1210188,hard,Dynamic changes over time,3,1216678,participant_08
+20,9,animal/Giraffe1.mp4,Animal-Giraffe,Animal,TRUE,Giraffe,TRUE,1341635,,,,,,,normal,Dynamic changes over time,3,1351247,participant_08
+21,89,human/SoccerJuggling0204.mp4,Human-SoccerJuggling,Human,TRUE,SoccerJuggling,TRUE,1376689,,,,,,,normal,Dynamic changes over time,4,1383072,participant_08
+22,140,human/Basketball0701.mp4,Human-Basketball,Human,TRUE,Basketball,TRUE,1442611,,,,,,,normal,Dynamic changes over time,3,1451352,participant_08
+23,37,animal/Cat15.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,1502397,,,,,,,normal,Dynamic changes over time,3,1510274,participant_08
+24,134,human/BalanceBeam1101.mp4,Human-BalanceBeam,Animal,FALSE,not sure,FALSE,1627419,,,,,,,hard,Dynamic changes over time,2,1634517,participant_08
+25,63,animal/Cat6.mp4,Animal-Cat,Animal,TRUE,Giraffe,FALSE,1664225,,,,,,,normal,Dynamic changes over time,3,1671646,participant_08
+26,11,animal/Seaturtle1.mp4,Animal-SeaTurtle,Animal,TRUE,SeaTurtle,TRUE,1692295,,,,,,,easy,Dynamic changes over time,4,1698344,participant_08
+27,204,3d/Path-based motion 1.mp4,3D-Path-Path,Animal,FALSE,not sure,FALSE,1800977,,,,,,,normal,Dynamic changes over time,3,1810115,participant_08
+28,33,animal/Cat14.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,1823121,,,,,,,normal,Dynamic changes over time,3,1848596,participant_08
+29,199,3d/Translation-Bottom Top2.mp4,3D-Translate-BottomTop,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,1894962,1894962,normal,Dynamic changes over time,3,1901613,participant_08
+30,194,3d/Rotate-Up Down4.mp4,3D-Rotate-UpDown,Human,FALSE,not sure,FALSE,2003075,,,,,,,hard,Dynamic changes over time,2,2011870,participant_08
+1,165,human/BodyWeightSquats0101.mp4,Human-BodyWeightSquats,Human,TRUE,BodyWeightSquats,TRUE,18078,,,,,,,normal,Dynamic changes over time,4,23315,participant_09
+2,25,animal/Rat1.mp4,Animal-Rat,Animal,TRUE,Rat,TRUE,29815,,,,,,,easy,Static contour,4,35842,participant_09
+3,46,animal/Fox1.mp4,Animal-Fox,3D,FALSE,,,,Translate,FALSE,LeftRight,FALSE,61571,61571,hard,Dynamic changes over time,2,68335,participant_09
+4,54,animal/Frog1.mp4,Animal-Frog,Animal,TRUE,Frog,TRUE,77821,,,,,,,easy,Static contour,4,82054,participant_09
+5,190,3d/Translation-Bottom Top4.mp4,3D-Translate-BottomTop,3D,TRUE,,,,Rotate,FALSE,DownUp,FALSE,98098,98098,normal,Dynamic changes over time,4,108582,participant_09
+6,121,human/CleanAndJerk0101.mp4,Human-CleanAndJerk,Human,TRUE,CleanAndJerk,TRUE,120612,,,,,,,normal,Dynamic changes over time,3,125686,participant_09
+7,217,3d/Scaling-zoomin5.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Scaling,TRUE,ZoomIn,TRUE,135412,135412,normal,Dynamic changes over time,2,142305,participant_09
+8,95,human/BasketballDunk0104.mp4,Human-BasketballDunk,3D,FALSE,,,,Scaling,FALSE,ZoomIn,FALSE,152310,152310,hard,Dynamic changes over time,2,158548,participant_09
+9,171,human/BaseballPitch1701.mp4,Human-BaseballPitch,Human,TRUE,not sure,FALSE,179939,,,,,,,hard,Dynamic changes over time,1,186973,participant_09
+10,99,human/BasketballDunk0407.mp4,Human-BasketballDunk,Human,TRUE,not sure,FALSE,244498,,,,,,,easy,Dynamic changes over time,4,264756,participant_09
+11,15,animal/Crocodile1.mp4,Animal-Crocodile1,Animal,TRUE,Crocodile1,TRUE,307648,,,,,,,easy,Static contour,4,313135,participant_09
+12,204,3d/Path-based motion 1.mp4,3D-Path-Path,3D,TRUE,,,,Path,TRUE,Path,TRUE,320425,320425,hard,Dynamic changes over time,4,326221,participant_09
+13,104,human/JumpRope0301.mp4,Human-JumpRope,Human,TRUE,JumpRope,TRUE,332275,,,,,,,easy,Dynamic changes over time,4,337431,participant_09
+14,200,3d/Translation-Top Bottom4.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Translate,TRUE,TopBottom,TRUE,351532,351532,normal,Dynamic changes over time,3,357512,participant_09
+15,189,3d/Rotate-Left Right2.mp4,3D-Rotate-LeftRight,3D,TRUE,,,,Rotate,TRUE,LeftRight,TRUE,369432,369432,easy,Dynamic changes over time,4,374275,participant_09
+16,28,animal/Camel2.mp4,Animal-Camel,Animal,TRUE,not sure,FALSE,393150,,,,,,,hard,Dynamic changes over time,1,397878,participant_09
+17,67,animal/Dog4.mp4,Animal-Dog,Animal,TRUE,Goat,FALSE,404492,,,,,,,hard,Dynamic changes over time,2,410957,participant_09
+18,179,3d/Translation-Left Right4.mp4,3D-Translate-LeftRight,3D,TRUE,,,,Translate,TRUE,LeftRight,TRUE,427437,427437,normal,Dynamic changes over time,2,462289,participant_09
+19,207,3d/Translation-Behind Front2.mp4,3D-Translate-BehindFront,3D,TRUE,,,,Translate,TRUE,BehindFront,TRUE,474499,474499,normal,Dynamic changes over time,2,479998,participant_09
+20,37,animal/Cat15.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,484939,,,,,,,easy,Static contour,5,490007,participant_09
+21,65,animal/Goat2.mp4,Animal-Goat,Animal,TRUE,Goat,TRUE,494206,,,,,,,easy,Static contour,4,543818,participant_09
+22,23,animal/Camel1.mp4,Animal-Camel,Animal,TRUE,Tiger,FALSE,549721,,,,,,,normal,Static contour,4,556032,participant_09
+23,209,3d/Translation-Right Left4.mp4,3D-Translate-RightLeft,3D,TRUE,,,,Translate,TRUE,RightLeft,TRUE,562456,562456,normal,Dynamic changes over time,4,566403,participant_09
+24,173,human/Archery0101.mp4,Human-Archery,Human,TRUE,Archery,TRUE,570415,,,,,,,normal,Dynamic changes over time,4,578898,participant_09
+25,133,human/Diving0401.mp4,Human-Diving,Human,TRUE,Diving,TRUE,592298,,,,,,,easy,Dynamic changes over time,5,596765,participant_09
+26,185,3d/Scaling-zoomout2.mp4,3D-Scaling-ZoomOut,3D,TRUE,,,,Scaling,TRUE,ZoomOut,TRUE,615615,615615,normal,Dynamic changes over time,4,623314,participant_09
+27,157,human/BaseballPitch1101.mp4,Human-BaseballPitch,Animal,FALSE,not sure,FALSE,646012,,,,,,,hard,Dynamic changes over time,1,654781,participant_09
+28,72,animal/Dog1.mp4,Animal-Dog,Animal,TRUE,Dog,TRUE,659336,,,,,,,easy,Static contour,4,664216,participant_09
+29,203,3d/Orientation-based motion1.mp4,3D-Orientation-Orientation,3D,TRUE,,,,Orientation,TRUE,Orientation,TRUE,678666,678666,hard,Dynamic changes over time,2,683110,participant_09
+30,103,human/BalanceBeam0605.mp4,Human-BalanceBeam,Human,TRUE,BalanceBeam,TRUE,690100,,,,,,,easy,Dynamic changes over time,4,695053,participant_09
+1,210,3d/Translation-Right Left2.mp4,3D-Translate-RightLeft,3D,TRUE,,,,Translate,TRUE,LeftRight,FALSE,140920,140920,easy,Dynamic changes over time,4,180185,participant_10
+2,169,human/BenchPress0407.mp4,Human-BenchPress,Human,TRUE,BoxingSpeedBag,FALSE,242401,,,,,,,normal,Dynamic changes over time,4,279728,participant_10
+3,76,animal/Dog2.mp4,Animal-Dog,Animal,TRUE,not sure,FALSE,296147,,,,,,,easy,Dynamic changes over time,5,304025,participant_10
+4,183,3d/Rotate-Down Up3.mp4,3D-Rotate-DownUp,3D,TRUE,,,,Other,FALSE,Other,FALSE,415786,415786,hard,Dynamic changes over time,2,427602,participant_10
+5,137,human/Basketball0104.mp4,Human-Basketball,Human,TRUE,Basketball,TRUE,446597,,,,,,,normal,Dynamic changes over time,4,453559,participant_10
+6,205,3d/Rotate-Up Down3.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Rotate,TRUE,Around,FALSE,532949,532949,normal,Dynamic changes over time,3,542990,participant_10
+7,98,human/JumpRope0102.mp4,Human-JumpRope,Human,TRUE,JumpRope,TRUE,560606,,,,,,,easy,Dynamic changes over time,4,578949,participant_10
+8,47,animal/Leopard2.mp4,Animal-Leopard,Animal,TRUE,Leopard,TRUE,607074,,,,,,,normal,Dynamic changes over time,4,614413,participant_10
+9,17,animal/Monkey2.mp4,Animal-Monkey,Animal,TRUE,Monkey,TRUE,648217,,,,,,,normal,Dynamic changes over time,4,654507,participant_10
+10,21,animal/Cat9.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,696026,,,,,,,normal,Dynamic changes over time,4,704318,participant_10
+11,60,animal/Frog2.mp4,Animal-Frog,Animal,TRUE,Frog,TRUE,752307,,,,,,,hard,Dynamic changes over time,4,762454,participant_10
+12,182,3d/Scaling-zoomout3.mp4,3D-Scaling-ZoomOut,3D,TRUE,,,,Scaling,TRUE,ZoomOut,TRUE,826597,826597,easy,Dynamic changes over time,4,837262,participant_10
+13,48,animal/Dear3.mp4,Animal-Dear,Animal,TRUE,Horse,FALSE,897118,,,,,,,hard,Dynamic changes over time,2,902762,participant_10
+14,198,3d/Path-based motion 2.mp4,3D-Path-Path,Human,FALSE,FloorGymnastics,FALSE,987618,,,,,,,hard,Dynamic changes over time,1,997770,participant_10
+15,59,animal/Cat11.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,1066339,,,,,,,hard,Dynamic changes over time,2,1074046,participant_10
+16,83,human/JumpingJack0107.mp4,Human-JumpingJack,Human,TRUE,JumpingJack,TRUE,1096780,,,,,,,easy,Dynamic changes over time,4,1103422,participant_10
+17,219,3d/Rotate-Right Left4.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,1153037,1153037,normal,Dynamic changes over time,2,1158922,participant_10
+18,203,3d/Orientation-based motion1.mp4,3D-Orientation-Orientation,3D,TRUE,,,,Other,FALSE,Other,FALSE,1202184,1202184,hard,Dynamic changes over time,2,1210005,participant_10
+19,178,3d/Translation-Front Behind2.mp4,3D-Translate-FrontBehind,3D,TRUE,,,,Scaling,FALSE,ZoomOut,FALSE,1251007,1251007,normal,Dynamic changes over time,3,1256614,participant_10
+20,68,animal/Goat1.mp4,Animal-Goat,Animal,TRUE,Goat,TRUE,1274311,,,,,,,easy,Dynamic changes over time,4,1280225,participant_10
+21,139,human/TennisSwing1806.mp4,Human-TennisSwing,Human,TRUE,Shotput,FALSE,1387317,,,,,,,hard,Dynamic changes over time,2,1394105,participant_10
+22,135,human/Archery0404.mp4,Human-Archery,Animal,FALSE,Shark,FALSE,1450327,,,,,,,hard,Dynamic changes over time,2,1455837,participant_10
+23,7,animal/Bird1.mp4,Animal-Bird,Animal,TRUE,Giraffe,FALSE,1494283,,,,,,,normal,Dynamic changes over time,3,1500019,participant_10
+24,208,3d/Rotate-Up Down2.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Rotate,TRUE,UpDown,TRUE,1547200,1547200,normal,Dynamic changes over time,3,1558572,participant_10
+25,102,human/BaseballPitch0707.mp4,Human-BaseballPitch,Human,TRUE,Bowling,FALSE,1591349,,,,,,,normal,Dynamic changes over time,4,1611053,participant_10
+26,82,human/JumpingJack0701.mp4,Human-JumpingJack,Human,TRUE,JumpingJack,TRUE,1638929,,,,,,,normal,Dynamic changes over time,3,1644777,participant_10
+27,56,animal/Cat5.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,1680292,,,,,,,normal,Dynamic changes over time,3,1689840,participant_10
+28,133,human/Diving0401.mp4,Human-Diving,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,1784292,1784292,hard,Dynamic changes over time,2,1791481,participant_10
+29,179,3d/Translation-Left Right4.mp4,3D-Translate-LeftRight,3D,TRUE,,,,Rotate,FALSE,LeftRight,TRUE,1806892,1806892,normal,Dynamic changes over time,3,1813560,participant_10
+30,168,human/Typing0101.mp4,Human-Typing,Human,TRUE,Typing,TRUE,1864385,,,,,,,easy,Dynamic changes over time,4,1870935,participant_10
+1,71,animal/Wolf1.mp4,Animal-Wolf,Animal,TRUE,Horse,FALSE,40254,,,,,,,hard,Dynamic changes over time,3,58535,participant_11
+2,67,animal/Dog4.mp4,Animal-Dog,Animal,TRUE,Dog,TRUE,115087,,,,,,,easy,Dynamic changes over time,5,127614,participant_11
+3,217,3d/Scaling-zoomin5.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,not sure,FALSE,not sure,FALSE,199187,199187,easy,Static contour,3,234349,participant_11
+4,199,3d/Translation-Bottom Top2.mp4,3D-Translate-BottomTop,3D,TRUE,,,,Path,FALSE,Path,FALSE,262160,262160,easy,Dynamic changes over time,5,283463,participant_11
+5,140,human/Basketball0701.mp4,Human-Basketball,Human,TRUE,Basketball,TRUE,310204,,,,,,,easy,Dynamic changes over time,5,321220,participant_11
+6,119,human/Bike01.mp4,Human-Bike,Human,TRUE,Bike,TRUE,338141,,,,,,,easy,Dynamic changes over time,5,345908,participant_11
+7,117,human/BaseballPitch0104.mp4,Human-BaseballPitch,Human,TRUE,BaseballPitch,TRUE,401002,,,,,,,easy,Dynamic changes over time,5,421288,participant_11
+8,73,animal/Tiger3.mp4,Animal-Tiger,Animal,TRUE,Tiger,TRUE,432224,,,,,,,easy,Dynamic changes over time,5,441939,participant_11
+9,39,animal/Cat3.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,504999,,,,,,,easy,Dynamic changes over time,5,523341,participant_11
+10,173,human/Archery0101.mp4,Human-Archery,Human,TRUE,not sure,FALSE,582752,,,,,,,normal,Static contour,5,594484,participant_11
+11,203,3d/Orientation-based motion1.mp4,3D-Orientation-Orientation,3D,TRUE,,,,Other,FALSE,Other,FALSE,656936,656936,hard,Dynamic changes over time,1,669675,participant_11
+12,188,3d/Scaling-zoomout1.mp4,3D-Scaling-ZoomOut,3D,TRUE,,,,not sure,FALSE,not sure,FALSE,694558,694558,hard,Dynamic changes over time,3,704117,participant_11
+13,62,animal/Jellyfish1.mp4,Animal-Jellyfish,Animal,TRUE,Jellyfish,TRUE,750875,,,,,,,normal,Static contour,4,773385,participant_11
+14,147,human/Billiards0407.mp4,Human-Billiards,3D,FALSE,,,,Translate,FALSE,TopBottom,FALSE,819599,819599,hard,Dynamic changes over time,2,828204,participant_11
+15,192,3d/Translation-Top Bottom2.mp4,3D-Translate-TopBottom,3D,TRUE,,,,not sure,FALSE,not sure,FALSE,874124,874124,easy,Dynamic changes over time,5,889900,participant_11
+16,168,human/Typing0101.mp4,Human-Typing,Human,TRUE,Typing,TRUE,918874,,,,,,,easy,Dynamic changes over time,5,927316,participant_11
+17,111,human/Basketball0904.mp4,Human-Basketball,Human,TRUE,Basketball,TRUE,949197,,,,,,,easy,Dynamic changes over time,5,957849,participant_11
+18,134,human/BalanceBeam1101.mp4,Human-BalanceBeam,Human,TRUE,BalanceBeam,TRUE,984764,,,,,,,easy,Dynamic changes over time,5,994113,participant_11
+19,61,animal/Cat10.mp4,Animal-Cat,Human,FALSE,Cat,TRUE,1049704,,,,,,,normal,Dynamic changes over time,4,1062121,participant_11
+20,194,3d/Rotate-Up Down4.mp4,3D-Rotate-UpDown,3D,TRUE,,,,not sure,FALSE,not sure,FALSE,1119019,1119019,normal,Dynamic changes over time,2,1133019,participant_11
+21,49,animal/Fish1.mp4,Animal-Fish,Animal,TRUE,Fish,TRUE,1148330,,,,,,,easy,Dynamic changes over time,5,1155292,participant_11
+22,181,3d/Translation-Left Right3.mp4,3D-Translate-LeftRight,3D,TRUE,,,,Rotate,FALSE,LeftRight,TRUE,1213462,1213462,easy,Dynamic changes over time,5,1224677,participant_11
+23,211,3d/Translation-Right Left3.mp4,3D-Translate-RightLeft,3D,TRUE,,,,Rotate,FALSE,RightLeft,TRUE,1250423,1250423,easy,Dynamic changes over time,5,1262807,participant_11
+24,207,3d/Translation-Behind Front2.mp4,3D-Translate-BehindFront,3D,TRUE,,,,Scaling,FALSE,ZoomOut,FALSE,1278432,1278432,easy,Dynamic changes over time,5,1292630,participant_11
+25,22,animal/Snake2.mp4,Animal-Snake,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,1332356,1332356,hard,Dynamic changes over time,1,1340811,participant_11
+26,169,human/BenchPress0407.mp4,Human-BenchPress,Human,TRUE,JumpRope,FALSE,1356680,,,,,,,easy,Dynamic changes over time,5,1367219,participant_11
+27,176,3d/Translation-Front Behind3.mp4,3D-Translate-FrontBehind,3D,TRUE,,,,Other,FALSE,Other,FALSE,1406179,1406179,easy,Dynamic changes over time,5,1416999,participant_11
+28,16,animal/Bird6.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,1429784,,,,,,,easy,Dynamic changes over time,5,1437880,participant_11
+29,36,animal/Leopard1.mp4,Animal-Leopard,Animal,TRUE,Horse,FALSE,1457069,,,,,,,easy,Dynamic changes over time,5,1465087,participant_11
+30,107,human/Archery1104.mp4,Human-Archery,Human,TRUE,BabyCrawling,FALSE,1511608,,,,,,,easy,Dynamic changes over time,5,1520208,participant_11
+1,45,animal/Leopard3.mp4,Animal-Leopard,3D,FALSE,,,,Other,FALSE,Other,FALSE,144794,144794,hard,Dynamic changes over time,1,190961,participant_12
+2,200,3d/Translation-Top Bottom4.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Translate,TRUE,BottomTop,FALSE,231566,231566,normal,Static contour,3,250911,participant_12
+3,5,animal/Turtle3.mp4,Animal-Turtle,Animal,TRUE,not sure,FALSE,285445,,,,,,,easy,Dynamic changes over time,3,298368,participant_12
+4,178,3d/Translation-Front Behind2.mp4,3D-Translate-FrontBehind,Human,FALSE,FrontBehind,TRUE,361199,,,,,,,,Static contour,2,372761,participant_12
+5,147,human/Billiards0407.mp4,Human-Billiards,Animal,FALSE,not sure,FALSE,404321,,,,,,,hard,Dynamic changes over time,1,414444,participant_12
+6,52,animal/Cat4.mp4,Animal-Cat,Animal,TRUE,not sure,FALSE,437954,,,,,,,easy,Static contour,4,461334,participant_12
+7,206,3d/Translation-Behind Front3.mp4,3D-Translate-BehindFront,3D,TRUE,,,,Other,FALSE,Other,FALSE,487632,487632,hard,Dynamic changes over time,1,498303,participant_12
+8,150,human/TaiChi2103.mp4,Human-TaiChi,Human,TRUE,TaiChi,TRUE,527212,,,,,,,normal,Dynamic changes over time,3,540713,participant_12
+9,83,human/JumpingJack0107.mp4,Human-JumpingJack,Human,TRUE,JumpingJack,TRUE,558421,,,,,,,easy,Dynamic changes over time,5,570193,participant_12
+10,213,3d/Rotate-Right Left3.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Rotate,TRUE,Around,FALSE,605028,605028,easy,Dynamic changes over time,3,626492,participant_12
+11,156,human/Basketball2204.mp4,Human-Basketball,Human,TRUE,Basketball,TRUE,643588,,,,,,,easy,Dynamic changes over time,5,656958,participant_12
+12,196,3d/Rotate-Left Right4.mp4,3D-Rotate-LeftRight,Animal,FALSE,not sure,FALSE,674781,,,,,,,easy,Dynamic changes over time,2,685631,participant_12
+13,218,3d/Scaling-zoomin4.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Scaling,TRUE,ZoomOut,FALSE,714781,714781,easy,Dynamic changes over time,4,736668,participant_12
+14,170,human/Bowling0107.mp4,Human-Bowling,Human,TRUE,not sure,FALSE,756064,,,,,,,hard,Dynamic changes over time,1,764927,participant_12
+15,184,3d/Rotate-Down Up2.mp4,3D-Rotate-DownUp,3D,TRUE,,,,Other,FALSE,Other,FALSE,788800,788800,hard,Dynamic changes over time,2,800657,participant_12
+16,180,3d/Rotate-Aroundmp4.mp4,3D-Rotate-Around,3D,TRUE,,,,Rotate,TRUE,Around,TRUE,816946,816946,normal,Dynamic changes over time,3,824114,participant_12
+17,114,human/Diving1101.mp4,Human-Diving,Animal,FALSE,Giraffe,FALSE,845147,,,,,,,normal,Static contour,3,854500,participant_12
+18,217,3d/Scaling-zoomin5.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Scaling,TRUE,ZoomIn,TRUE,870312,870312,easy,Dynamic changes over time,3,879669,participant_12
+19,216,3d/Rotate-Right Left2.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Rotate,TRUE,Around,FALSE,911894,911894,normal,Dynamic changes over time,3,918237,participant_12
+20,89,human/SoccerJuggling0204.mp4,Human-SoccerJuggling,Human,TRUE,SoccerJuggling,TRUE,937920,,,,,,,normal,Dynamic changes over time,3,945981,participant_12
+21,90,human/BalanceBeam0104.mp4,Human-BalanceBeam,Human,TRUE,not sure,FALSE,964622,,,,,,,easy,Dynamic changes over time,2,974471,participant_12
+22,30,animal/Rat2.mp4,Animal-Rat,Animal,TRUE,Rat,TRUE,988887,,,,,,,easy,Dynamic changes over time,3,995156,participant_12
+23,28,animal/Camel2.mp4,Animal-Camel,3D,FALSE,,,,Rotate,FALSE,Around,FALSE,1014276,1014276,easy,Dynamic changes over time,2,1021485,participant_12
+24,32,animal/Cat2.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,1039485,,,,,,,normal,Dynamic changes over time,2,1045194,participant_12
+25,85,human/BalanceBeam2304.mp4,Human-BalanceBeam,Human,TRUE,BalanceBeam,TRUE,1073428,,,,,,,normal,Dynamic changes over time,2,1081069,participant_12
+26,42,animal/Ostrich3.mp4,Animal-Ostrich,Animal,TRUE,not sure,FALSE,1095957,,,,,,,normal,Dynamic changes over time,2,1106444,participant_12
+27,16,animal/Bird6.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,1112588,,,,,,,easy,Dynamic changes over time,4,1119206,participant_12
+28,118,human/CliffDiving2303.mp4,Human-CliffDiving,Human,TRUE,not sure,FALSE,1144758,,,,,,,normal,Dynamic changes over time,2,1151500,participant_12
+29,13,animal/Bird5.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,1167158,,,,,,,easy,Dynamic changes over time,2,1177419,participant_12
+30,55,animal/Cat13.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,1183048,,,,,,,easy,Dynamic changes over time,3,1190089,participant_12
+1,82,human/JumpingJack0701.mp4,Human-JumpingJack,Human,TRUE,JumpingJack,TRUE,42411,,,,,,,easy,Dynamic changes over time,4,56658,participant_13
+2,124,human/WalkingWithDog0504.mp4,Human-WalkingWithDog,Human,TRUE,WalkingWithDog,TRUE,73618,,,,,,,normal,Dynamic changes over time,3,107677,participant_13
+3,90,human/BalanceBeam0104.mp4,Human-BalanceBeam,Human,TRUE,JumpRope,FALSE,129075,,,,,,,normal,Dynamic changes over time,5,152448,participant_13
+4,177,3d/Rotate-Down Up4.mp4,3D-Rotate-DownUp,3D,TRUE,,,,not sure,FALSE,not sure,FALSE,178880,178880,hard,Dynamic changes over time,3,186547,participant_13
+5,179,3d/Translation-Left Right4.mp4,3D-Translate-LeftRight,3D,TRUE,,,,Rotate,FALSE,RightLeft,FALSE,214976,214976,easy,Dynamic changes over time,4,224779,participant_13
+6,49,animal/Fish1.mp4,Animal-Fish,Animal,TRUE,Snake,FALSE,270167,,,,,,,hard,Dynamic changes over time,2,279178,participant_13
+7,3,animal/Shark2.mp4,Animal-Shark,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,304759,304759,hard,Dynamic changes over time,2,320186,participant_13
+8,65,animal/Goat2.mp4,Animal-Goat,Animal,TRUE,Tiger,FALSE,334482,,,,,,,normal,Static contour,4,343690,participant_13
+9,211,3d/Translation-Right Left3.mp4,3D-Translate-RightLeft,3D,TRUE,,,,not sure,FALSE,not sure,FALSE,368488,368488,normal,Static contour,2,376406,participant_13
+10,36,animal/Leopard1.mp4,Animal-Leopard,Animal,TRUE,Leopard,TRUE,384596,,,,,,,easy,Dynamic changes over time,4,389941,participant_13
+11,97,human/BaseballPitch0101.mp4,Human-BaseballPitch,Human,TRUE,Archery,FALSE,406945,,,,,,,normal,Dynamic changes over time,3,415714,participant_13
+12,138,human/BreastStroke0104.mp4,Human-BreastStroke,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,439063,439063,hard,Static contour,2,446512,participant_13
+13,213,3d/Rotate-Right Left3.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Translate,FALSE,LeftRight,FALSE,459287,459287,normal,Static contour,2,468486,participant_13
+14,217,3d/Scaling-zoomin5.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,477745,477745,normal,Dynamic changes over time,3,486036,participant_13
+15,197,3d/Orientation-based motion2.mp4,3D-Orientation-Orientation,3D,TRUE,,,,Path,FALSE,Path,FALSE,498214,498214,normal,Dynamic changes over time,2,502929,participant_13
+16,28,animal/Camel2.mp4,Animal-Camel,3D,FALSE,,,,Translate,FALSE,FrontBehind,FALSE,518722,518722,normal,Dynamic changes over time,3,523690,participant_13
+17,116,human/SoccerJuggling0503.mp4,Human-SoccerJuggling,Human,TRUE,SoccerJuggling,TRUE,535428,,,,,,,normal,Dynamic changes over time,4,543136,participant_13
+18,212,3d/Scaling-zoomin1.mp4,3D-Scaling-ZoomIn,Human,FALSE,FloorGymnastics,FALSE,563061,,,,,,,,Static contour,1,567967,participant_13
+19,196,3d/Rotate-Left Right4.mp4,3D-Rotate-LeftRight,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,576473,576473,normal,Dynamic changes over time,2,580739,participant_13
+20,200,3d/Translation-Top Bottom4.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,597003,597003,easy,Dynamic changes over time,2,604022,participant_13
+21,104,human/JumpRope0301.mp4,Human-JumpRope,Human,TRUE,JumpRope,TRUE,622241,,,,,,,normal,Static contour,3,628667,participant_13
+22,34,animal/Dear1.mp4,Animal-Dear,Human,FALSE,not sure,FALSE,659022,,,,,,,normal,Static contour,2,665792,participant_13
+23,121,human/CleanAndJerk0101.mp4,Human-CleanAndJerk,Animal,FALSE,not sure,FALSE,712394,,,,,,,hard,Dynamic changes over time,2,729223,participant_13
+24,30,animal/Rat2.mp4,Animal-Rat,Animal,TRUE,Tiger,FALSE,750351,,,,,,,normal,Static contour,2,756567,participant_13
+25,86,human/BalanceBeam0701.mp4,Human-BalanceBeam,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,768974,768974,,Dynamic changes over time,3,774116,participant_13
+26,73,animal/Tiger3.mp4,Animal-Tiger,Animal,TRUE,Tiger,TRUE,779844,,,,,,,easy,Dynamic changes over time,4,786173,participant_13
+27,205,3d/Rotate-Up Down3.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Translate,FALSE,TopBottom,FALSE,803083,803083,normal,Static contour,2,809748,participant_13
+28,144,human/BaseballPitch1401.mp4,Human-BaseballPitch,Human,TRUE,Shotput,FALSE,873546,,,,,,,hard,Dynamic changes over time,2,880501,participant_13
+29,45,animal/Leopard3.mp4,Animal-Leopard,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,892093,892093,normal,Dynamic changes over time,3,902010,participant_13
+30,12,animal/Bear1.mp4,Animal-Camel,Animal,TRUE,Tiger,FALSE,908767,,,,,,,normal,Dynamic changes over time,3,916882,participant_13
+1,216,3d/Rotate-Right Left2.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Rotate,TRUE,RightLeft,TRUE,372106,372106,easy,Dynamic changes over time,4,436866,participant_14
+2,166,human/CleanAndJerk1101.mp4,Human-CleanAndJerk,Human,TRUE,CleanAndJerk,TRUE,494542,,,,,,,easy,Dynamic changes over time,5,509006,participant_14
+3,138,human/BreastStroke0104.mp4,Human-BreastStroke,3D,FALSE,,,,Path,FALSE,Path,FALSE,563445,563445,hard,Dynamic changes over time,2,578905,participant_14
+4,183,3d/Rotate-Down Up3.mp4,3D-Rotate-DownUp,3D,TRUE,,,,Path,FALSE,Path,FALSE,620349,620349,hard,Dynamic changes over time,1,632867,participant_14
+5,104,human/JumpRope0301.mp4,Human-JumpRope,Human,TRUE,JumpRope,TRUE,642158,,,,,,,easy,Dynamic changes over time,5,656043,participant_14
+6,147,human/Billiards0407.mp4,Human-Billiards,3D,FALSE,,,,not sure,FALSE,not sure,FALSE,683995,683995,hard,Dynamic changes over time,1,697087,participant_14
+7,181,3d/Translation-Left Right3.mp4,3D-Translate-LeftRight,Animal,FALSE,Shark,FALSE,772730,,,,,,,normal,Dynamic changes over time,3,785008,participant_14
+8,65,animal/Goat2.mp4,Animal-Goat,Animal,TRUE,Cat,FALSE,797061,,,,,,,easy,Dynamic changes over time,4,812855,participant_14
+9,37,animal/Cat15.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,823368,,,,,,,easy,Dynamic changes over time,5,831549,participant_14
+10,192,3d/Translation-Top Bottom2.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Scaling,FALSE,ZoomIn,FALSE,863531,863531,hard,Dynamic changes over time,3,887131,participant_14
+11,13,animal/Bird5.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,921784,,,,,,,normal,Dynamic changes over time,3,936742,participant_14
+12,196,3d/Rotate-Left Right4.mp4,3D-Rotate-LeftRight,3D,TRUE,,,,Rotate,TRUE,LeftRight,TRUE,958759,958759,,Dynamic changes over time,5,971875,participant_14
+13,23,animal/Camel1.mp4,Animal-Camel,Animal,TRUE,Leopard,FALSE,991111,,,,,,,easy,Dynamic changes over time,5,1001354,participant_14
+14,77,human/Archery1004.mp4,Human-Archery,Human,TRUE,Archery,TRUE,1019627,,,,,,,easy,Dynamic changes over time,5,1028001,participant_14
+15,150,human/TaiChi2103.mp4,Human-TaiChi,Human,TRUE,TaiChi,TRUE,1040927,,,,,,,easy,Dynamic changes over time,4,1053899,participant_14
+16,15,animal/Crocodile1.mp4,Animal-Crocodile1,Animal,TRUE,Crocodile1,TRUE,1069991,,,,,,,easy,Dynamic changes over time,5,1080664,participant_14
+17,180,3d/Rotate-Aroundmp4.mp4,3D-Rotate-Around,3D,TRUE,,,,Rotate,TRUE,RightLeft,FALSE,1095661,1095661,easy,Dynamic changes over time,4,1110486,participant_14
+18,73,animal/Tiger3.mp4,Animal-Tiger,Animal,TRUE,Tiger,TRUE,1131745,,,,,,,easy,Dynamic changes over time,4,1154895,participant_14
+19,42,animal/Ostrich3.mp4,Animal-Ostrich,Animal,TRUE,Ostrich,TRUE,1197418,,,,,,,easy,Dynamic changes over time,4,1214328,participant_14
+20,31,animal/Rhino3.mp4,Animal-Rhino,Animal,TRUE,Rhino,TRUE,1232337,,,,,,,easy,Dynamic changes over time,4,1243127,participant_14
+21,204,3d/Path-based motion 1.mp4,3D-Path-Path,Human,FALSE,Path,TRUE,1321618,,,,,,,hard,Dynamic changes over time,1,1334747,participant_14
+22,117,human/BaseballPitch0104.mp4,Human-BaseballPitch,Human,TRUE,BaseballPitch,TRUE,1367694,,,,,,,easy,Dynamic changes over time,4,1379439,participant_14
+23,109,human/BaseballPitch0704.mp4,Human-BaseballPitch,Human,TRUE,BaseballPitch,TRUE,1391034,,,,,,,easy,Dynamic changes over time,4,1400583,participant_14
+24,176,3d/Translation-Front Behind3.mp4,3D-Translate-FrontBehind,3D,TRUE,,,,Rotate,FALSE,UpDown,FALSE,1441184,1441184,easy,Dynamic changes over time,3,1459218,participant_14
+25,197,3d/Orientation-based motion2.mp4,3D-Orientation-Orientation,3D,TRUE,,,,Orientation,TRUE,Orientation,TRUE,1494100,1494100,normal,Dynamic changes over time,5,1509273,participant_14
+26,146,human/JumpRope1403.mp4,Human-JumpRope,Human,TRUE,JumpRope,TRUE,1528314,,,,,,,easy,Dynamic changes over time,4,1552512,participant_14
+27,19,animal/Monkey1.mp4,Animal-Monkey,Animal,TRUE,Monkey,TRUE,1596846,,,,,,,easy,Dynamic changes over time,5,1610500,participant_14
+28,25,animal/Rat1.mp4,Animal-Rat,Animal,TRUE,Rat,TRUE,1638229,,,,,,,easy,Dynamic changes over time,5,1645897,participant_14
+29,177,3d/Rotate-Down Up4.mp4,3D-Rotate-DownUp,3D,TRUE,,,,Rotate,TRUE,UpDown,FALSE,1660739,1660739,easy,Dynamic changes over time,5,1668398,participant_14
+30,142,human/Basketball0107.mp4,Human-Basketball,Human,TRUE,Basketball,TRUE,1691958,,,,,,,easy,Dynamic changes over time,5,1701179,participant_14
+1,39,animal/Cat3.mp4,Animal-Cat,Animal,TRUE,Cat,TRUE,97384,,,,,,,hard,Dynamic changes over time,3,124336,participant_15
+2,118,human/CliffDiving2303.mp4,Human-CliffDiving,Human,TRUE,CliffDiving,TRUE,162752,,,,,,,normal,Dynamic changes over time,3,173975,participant_15
+3,85,human/BalanceBeam2304.mp4,Human-BalanceBeam,Human,TRUE,BalanceBeam,TRUE,195876,,,,,,,easy,Dynamic changes over time,5,205549,participant_15
+4,18,animal/Snake4.mp4,Animal-Snake,Animal,TRUE,Snake,TRUE,218106,,,,,,,easy,Static contour,5,229728,participant_15
+5,189,3d/Rotate-Left Right2.mp4,3D-Rotate-LeftRight,3D,TRUE,,,,Rotate,TRUE,RightLeft,FALSE,273928,273928,easy,Static contour,4,286678,participant_15
+6,116,human/SoccerJuggling0503.mp4,Human-SoccerJuggling,Human,TRUE,SoccerJuggling,TRUE,311826,,,,,,,easy,Static contour,4,331326,participant_15
+7,28,animal/Camel2.mp4,Animal-Camel,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,371868,371868,hard,Static contour,1,383069,participant_15
+8,217,3d/Scaling-zoomin5.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Scaling,TRUE,ZoomOut,FALSE,401920,401920,easy,Static contour,5,435218,participant_15
+9,31,animal/Rhino3.mp4,Animal-Rhino,Animal,TRUE,Rhino,TRUE,461771,,,,,,,,Dynamic changes over time,5,483704,participant_15
+10,16,animal/Bird6.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,491520,,,,,,,easy,Static contour,5,511931,participant_15
+11,214,3d/Scaling-zoomin3.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Scaling,TRUE,ZoomIn,TRUE,540383,540383,hard,Dynamic changes over time,2,553212,participant_15
+12,160,human/Billiards2107.mp4,Human-Billiards,Human,TRUE,Billiards,TRUE,624759,,,,,,,normal,Dynamic changes over time,4,636049,participant_15
+13,127,human/TennisSwing0101.mp4,Human-TennisSwing,Human,TRUE,TennisSwing,TRUE,724771,,,,,,,hard,Dynamic changes over time,2,740458,participant_15
+14,176,3d/Translation-Front Behind3.mp4,3D-Translate-FrontBehind,3D,TRUE,,,,Scaling,FALSE,ZoomOut,FALSE,770334,770334,hard,Dynamic changes over time,1,782185,participant_15
+15,3,animal/Shark2.mp4,Animal-Shark,3D,FALSE,,,,Path,FALSE,Path,FALSE,837878,837878,hard,Dynamic changes over time,2,857293,participant_15
+16,219,3d/Rotate-Right Left4.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Rotate,TRUE,RightLeft,TRUE,904807,904807,easy,Dynamic changes over time,4,918913,participant_15
+17,147,human/Billiards0407.mp4,Human-Billiards,Human,TRUE,Billiards,TRUE,951496,,,,,,,hard,Dynamic changes over time,3,981997,participant_15
+18,7,animal/Bird1.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,1002943,,,,,,,easy,Dynamic changes over time,4,1018465,participant_15
+19,22,animal/Snake2.mp4,Animal-Snake,Animal,TRUE,Snake,TRUE,1047289,,,,,,,easy,Dynamic changes over time,5,1079328,participant_15
+20,177,3d/Rotate-Down Up4.mp4,3D-Rotate-DownUp,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,1132332,1132332,normal,Dynamic changes over time,2,1142252,participant_15
+21,218,3d/Scaling-zoomin4.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Scaling,TRUE,ZoomIn,TRUE,1163995,1163995,easy,Dynamic changes over time,5,1173878,participant_15
+22,213,3d/Rotate-Right Left3.mp4,3D-Rotate-RightLeft,3D,TRUE,,,,Rotate,TRUE,RightLeft,TRUE,1198233,1198233,normal,Dynamic changes over time,4,1210041,participant_15
+23,45,animal/Leopard3.mp4,Animal-Leopard,Animal,TRUE,Leopard,TRUE,1228138,,,,,,,easy,Static contour,5,1250554,participant_15
+24,151,human/Shotput0104.mp4,Human-Shotput,Human,TRUE,Shotput,TRUE,1343616,,,,,,,easy,Dynamic changes over time,5,1373673,participant_15
+25,209,3d/Translation-Right Left4.mp4,3D-Translate-RightLeft,3D,TRUE,,,,Rotate,FALSE,LeftRight,FALSE,1394512,1394512,easy,Dynamic changes over time,5,1402844,participant_15
+26,123,human/BaseballPitch2101.mp4,Human-BaseballPitch,Human,TRUE,BaseballPitch,TRUE,1436692,,,,,,,easy,Dynamic changes over time,5,1455451,participant_15
+27,138,human/BreastStroke0104.mp4,Human-BreastStroke,3D,FALSE,,,,Path,FALSE,Path,FALSE,1490327,1490327,hard,Static contour,1,1498797,participant_15
+28,2,animal/Bird2.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,1527999,,,,,,,normal,Dynamic changes over time,4,1539710,participant_15
+29,210,3d/Translation-Right Left2.mp4,3D-Translate-RightLeft,3D,TRUE,,,,Translate,TRUE,LeftRight,FALSE,1572847,1572847,normal,Dynamic changes over time,5,1583995,participant_15
+30,117,human/BaseballPitch0104.mp4,Human-BaseballPitch,Human,TRUE,BaseballPitch,TRUE,1598441,,,,,,,easy,Dynamic changes over time,5,1607093,participant_15
+1,13,animal/Bird5.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,28983,,,,,,,normal,Dynamic changes over time,2,35116,participant_16
+2,205,3d/Rotate-Up Down3.mp4,3D-Rotate-UpDown,3D,TRUE,,,,Rotate,TRUE,Around,FALSE,70999,70999,normal,Static contour,2,100921,participant_16
+3,4,animal/Bird3.mp4,Animal-Bird,Animal,TRUE,Jellyfish,FALSE,118934,,,,,,,hard,Dynamic changes over time,2,128855,participant_16
+4,159,human/BodyWeightSquats2501.mp4,Human-BodyWeightSquats,3D,FALSE,,,,Orientation,FALSE,no response,FALSE,152000,152000,normal,Static contour,3,173402,participant_16
+5,194,3d/Rotate-Up Down4.mp4,3D-Rotate-UpDown,Animal,FALSE,Elephant,FALSE,215115,,,,,,,normal,Static contour,3,225260,participant_16
+6,103,human/BalanceBeam0605.mp4,Human-BalanceBeam,Animal,FALSE,BalanceBeam,TRUE,240651,,,,,,,normal,Static contour,3,248432,participant_16
+7,169,human/BenchPress0407.mp4,Human-BenchPress,Human,TRUE,BoxingPunchingBag,FALSE,283555,,,,,,,easy,Dynamic changes over time,4,296149,participant_16
+8,56,animal/Cat5.mp4,Animal-Cat,Human,FALSE,Cat,TRUE,304427,,,,,,,easy,Static contour,5,318240,participant_16
+9,51,animal/Ostrich2.mp4,Animal-Ostrich,Animal,TRUE,Ostrich,TRUE,336013,,,,,,,easy,Dynamic changes over time,5,341935,participant_16
+10,209,3d/Translation-Right Left4.mp4,3D-Translate-RightLeft,3D,TRUE,,,,Orientation,FALSE,Orientation,FALSE,369670,369670,normal,Dynamic changes over time,4,377178,participant_16
+11,40,animal/Rhino2.mp4,Animal-Rhino,Animal,TRUE,Rhino,TRUE,390310,,,,,,,easy,Static contour,5,397771,participant_16
+12,217,3d/Scaling-zoomin5.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Other,FALSE,Other,FALSE,412397,412397,easy,Dynamic changes over time,4,419750,participant_16
+13,42,animal/Ostrich3.mp4,Animal-Ostrich,Animal,TRUE,Fox,FALSE,442691,,,,,,,normal,Dynamic changes over time,4,449247,participant_16
+14,134,human/BalanceBeam1101.mp4,Human-BalanceBeam,Human,TRUE,JumpingJack,FALSE,504662,,,,,,,easy,Dynamic changes over time,4,511756,participant_16
+15,75,animal/Dog3.mp4,Animal-Dog,Animal,TRUE,Dog,TRUE,523227,,,,,,,easy,Dynamic changes over time,5,529136,participant_16
+16,131,human/BandMarching0307.mp4,Human-BandMarching,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,566144,566144,normal,Dynamic changes over time,3,573222,participant_16
+17,77,human/Archery1004.mp4,Human-Archery,Human,TRUE,Shotput,FALSE,588702,,,,,,,easy,Dynamic changes over time,5,595740,participant_16
+18,215,3d/Scaling-zoomin2.mp4,3D-Scaling-ZoomIn,3D,TRUE,,,,Translate,FALSE,TopBottom,FALSE,638903,638903,normal,Dynamic changes over time,4,646442,participant_16
+19,76,animal/Dog2.mp4,Animal-Dog,Animal,TRUE,Leopard,FALSE,653275,,,,,,,normal,Dynamic changes over time,4,661510,participant_16
+20,3,animal/Shark2.mp4,Animal-Shark,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,699427,699427,hard,Dynamic changes over time,3,705436,participant_16
+21,165,human/BodyWeightSquats0101.mp4,Human-BodyWeightSquats,3D,FALSE,,,,Orientation,FALSE,Orientation,FALSE,733927,733927,hard,Dynamic changes over time,3,746022,participant_16
+22,200,3d/Translation-Top Bottom4.mp4,3D-Translate-TopBottom,3D,TRUE,,,,Translate,TRUE,TopBottom,TRUE,782236,782236,normal,Dynamic changes over time,4,787737,participant_16
+23,190,3d/Translation-Bottom Top4.mp4,3D-Translate-BottomTop,3D,TRUE,,,,Rotate,FALSE,UpDown,FALSE,828838,828838,normal,Dynamic changes over time,2,846733,participant_16
+24,157,human/BaseballPitch1101.mp4,Human-BaseballPitch,Human,TRUE,BaseballPitch,TRUE,858084,,,,,,,hard,Dynamic changes over time,2,862907,participant_16
+25,201,3d/Translation-Bottom Top3.mp4,3D-Translate-BottomTop,3D,TRUE,,,,Rotate,FALSE,DownUp,FALSE,882783,882783,hard,Static contour,4,888305,participant_16
+26,191,3d/Translation-Top Bottom3.mp4,3D-Translate-TopBottom,Human,FALSE,not sure,FALSE,922538,,,,,,,hard,Static contour,1,927836,participant_16
+27,203,3d/Orientation-based motion1.mp4,3D-Orientation-Orientation,3D,TRUE,,,,Rotate,FALSE,DownUp,FALSE,971188,971188,hard,Dynamic changes over time,2,975893,participant_16
+28,87,human/SoccerJuggling0403.mp4,Human-SoccerJuggling,Human,TRUE,SoccerJuggling,TRUE,984609,,,,,,,easy,Dynamic changes over time,5,989869,participant_16
+29,92,human/BoxingPunchingBag0303.mp4,Human-BoxingPunchingBag,Human,TRUE,BoxingPunchingBag,TRUE,1038622,,,,,,,easy,Dynamic changes over time,5,1043440,participant_16
+30,16,animal/Bird6.mp4,Animal-Bird,Animal,TRUE,Bird,TRUE,1050381,,,,,,,easy,Dynamic changes over time,5,1055659,participant_16
